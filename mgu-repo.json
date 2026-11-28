@@ -35,7 +35,13 @@
           "apps/_sources/collection-alexp50-bmw-apps-4fb5a5dba1ec/LICENSE"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "ADAS Feature Probe",
+          "description": "Доступность BMW в реальном времени и датчик состояния ЭБУ для акустического предупреждения о столкновении, предотвращения выезда и помощника при близком обгоне"
+        }
+      }
     },
     {
       "id": "advokat_live_adjustments",
@@ -62,7 +68,13 @@
           "apps/_sources/mlurker-advokat/README.md"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Advokat Engine Config",
+          "description": "Конфигурация двигателя для BMW MGU ID7. Выхлопная заслонка: OEM, ОТКРЫТЬ и ЗАКРЫТЬ по собственной диагностической линии автомобиля или в соответствии с режимом движения (Sport открыт, Eco Pro закрыт); удерживая время ожидания DME, Клоуз вернул обороты двигателя выше заданной. При выборе BM3, MHD или MG Flasher в настройках: переключение карты двигателя, бормотание, ASD (BM3) и максимальное охлаждение (MHD, MG Flasher). Экспериментально: xDrive выключается до завершения цикла зажигания (DSC LMV_FUNKTION), за собственной настройкой"
+        }
+      }
     },
     {
       "id": "ahg_control_center",
@@ -88,7 +100,13 @@
           "apps/_sources/idrive7-apps/kit/localization"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "AHG Control Center",
+          "description": "Панель управления After Hours Garage для ID7: датчики под напряжением, гибридная батарея, регистрация поездок, проверка работоспособности и стандартное управление выхлопной заслонкой MG1."
+        }
+      }
     },
     {
       "id": "ahg_digital_garage",
@@ -114,7 +132,13 @@
           "apps/_sources/idrive7-apps/kit/localization"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "AHG Digital Garage",
+          "description": "Сервисная книжка After Hours Garage для ID7: состояние автомобиля, сроки обслуживания, сканирование памяти неисправностей (только для чтения), изменения и записи."
+        }
+      }
     },
     {
       "id": "apm_airplay",
@@ -139,6 +163,12 @@
         "shared": [
           "tools/prebuilt.js"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "AirPlay",
+          "description": "Экран вашего iPhone на центральном дисплее с помощью дублирования экрана AirPlay, только при парковке. Звук остается по Bluetooth. В приложениях и общении."
+        }
       }
     },
     {
@@ -155,7 +185,13 @@
         "mgu-deploy": "0.7.0"
       },
       "optional": true,
-      "uninstallable": true
+      "uninstallable": true,
+      "texts": {
+        "ru": {
+          "title": "AirPlay receiver",
+          "description": "Требуется приложению AirPlay: получает экран iPhone (зеркалирование экрана AirPlay)."
+        }
+      }
     },
     {
       "id": "ambient_config",
@@ -184,7 +220,13 @@
           "apps/_sources/idrive7-apps/kit"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Ambient config",
+          "description": "Любой цвет окружающего освещения, анимации и внешний вид для каждого режима вождения."
+        }
+      }
     },
     {
       "id": "dorin_ambientdrive",
@@ -209,6 +251,12 @@
         "shared": [
           "tools/prebuilt.js"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Ambient Drive",
+          "description": "Автоматически меняет окружающее освещение в зависимости от стиля вождения. Независимые цвета для Sport, Sport Plus, SportИндивидуальный, Комфорт, Адаптивный, EcoPro, EcoProиндивидуальный и M/S. СТАНДАРТ сохраняет текущий цвет; настройки сохраняются. Домашний виджет с режимом, установкой цвета и статусом автоматизации. Тестовая версия."
+        }
       }
     },
     {
@@ -224,7 +272,13 @@
       "requires": {
         "mgu-deploy": "0.7.11"
       },
-      "uninstallable": true
+      "uninstallable": true,
+      "texts": {
+        "ru": {
+          "title": "Ambient Drive Service",
+          "description": "Применяет правила цвета и сохраняет настройки Ambient Drive между запусками. Обязательный компонент для Ambient Drive. Тестовая версия."
+        }
+      }
     },
     {
       "id": "iteriodev_ambient",
@@ -256,7 +310,13 @@
       ],
       "description": "Any color on the interior ambient light. Your car's zones in a list (the ones your car has): give each the main color, its own or the car's, or pick All zones. Color bars for any shade, brightness (or follow the car's), the car's nine colors, and six presets that keep the whole look. Drive modes: a color for each drive mode (Sport, Comfort, Eco Pro, their Plus and Individual, Adaptive) that the light switches to with the mode, on or off. Works while the car's own ambient light is on. Needs the Comfort tool from the same source. Works with the touchscreen or the iDrive controller. iDrive 7 and ",
       "path": "apps/_release/iteriodev_ambient",
-      "manifest": "app.json"
+      "manifest": "app.json",
+      "texts": {
+        "ru": {
+          "title": "Ambient Light",
+          "description": "Любой цвет внутреннего освещения. Зоны вашего автомобиля в списке (те, которые есть у вашего автомобиля): задайте каждой основной цвет, свой или автомобиля, или выберите Все зоны. Цветовые полосы для любого оттенка, яркости (или соответствуют цвету автомобиля), девять цветов автомобиля и шесть предустановок, сохраняющих весь внешний вид. Режимы движения: цвет для каждого режима движения (Sport, Comfort, Eco Pro, их Plus и индивидуальный, Adaptive), на который свет переключается при включении или выключении режима. Работает при включенном внешнем освещении автомобиля. Нужен инструмент Comfort из того же источника. Работает с сенсорным экраном или контроллером iDrive. iDrive 7 и"
+        }
+      }
     },
     {
       "id": "woodr_ambient",
@@ -284,7 +344,13 @@
           "apps/_sources/woody-apps/kit"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Ambient Studio",
+          "description": "Ваше окружающее освещение, созданное на базе автомобиля: коснитесь цвета, увеличьте яркость за пределами меню, нажмите кнопку ассистента дальнего света 4 раза, чтобы выбрать следующий цвет (6 раз для отслеживания оборотов), и отслеживайте обороты с помощью Redline (красный при предупреждающих оборотах, полная яркость в момент переключения передач)."
+        }
+      }
     },
     {
       "id": "aurelm_apex_chase",
@@ -308,6 +374,12 @@
         "shared": [
           "tools/fetch_release.py"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Apex Chase",
+          "description": "Погоня по лабиринту в ночном городе, нарисованная графическим рендерером со скоростью 60 кадров в секунду: автомобиль М собирает капли топлива, а четыре электромобиля охотятся за ним; банка NITRO разряжает аккумуляторы. Контроллер iDrive или свайпы. Только припаркованный."
+        }
       }
     },
     {
@@ -335,6 +407,12 @@
         "shared": [
           "apps/_sources/aq-flap-2.6.1/LICENSES"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "AQ Flap",
+          "description": "Управление вытяжной заслонкой в ​​режимах открытия, закрытия и автоматического режима."
+        }
       }
     },
     {
@@ -375,6 +453,12 @@
           "tools/build_extra_source_app.py",
           "data/extra-source-builds.json"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Battery & Electrical",
+          "description": "Монитор аккумулятора 12 В: напряжение, ток, заряд, состояние и температура, с вердиктом о работоспособности"
+        }
       }
     },
     {
@@ -409,6 +493,12 @@
           "apps/_ports/appstudio-idrive8/THIRD-PARTY.txt",
           "apps/_ports/appstudio-idrive8/AQ_PORT.json"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Bimmer Blocks",
+          "description": "Пазл с падающими блоками. Играйте только находясь на месте. Ручная пауза, следующий фрагмент, призрак и локальный рекорд."
+        }
       }
     },
     {
@@ -436,6 +526,12 @@
         "shared": [
           "tools/fetch_release.py"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Bimmer Code",
+          "description": "Каталог 10 функций G01 и чтение доступных блоков; запись кодировок отключена"
+        }
       }
     },
     {
@@ -470,6 +566,12 @@
           "apps/_ports/appstudio-idrive8/THIRD-PARTY.txt",
           "apps/_ports/appstudio-idrive8/AQ_PORT.json"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Bimmer Pass",
+          "description": "Личный журнал технического обслуживания, размеры шин и заданное давление, профиль автомобиля, модификации, моторное масло и номера деталей."
+        }
       }
     },
     {
@@ -498,6 +600,12 @@
         "shared": [
           "tools/fetch_release.py"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "BimmerVision",
+          "description": "Непрерывная запись на USB с четырех камер для iDrive 7 MGU с функцией Surround View. Включает удаленное резервное копирование на Google Диск через Wi-Fi, защиту клипов при срабатывании звукового сигнала и воспроизведение на телефоне/компьютере с записанными телеметрическими данными. Создавайте резервные копии выбранных записей через Интернет на телефоне и просматривайте сохраненные резервные копии BimmerVision на сайте bimmervision.app. Прямой захват не выполняет проверку подписки BMW Drive Recorder; автомобиль без прав еще не прошел физические испытания."
+        }
       }
     },
     {
@@ -521,6 +629,12 @@
         "size": 3390563,
         "sha256": "9aaa401a86ac55aa9959e6870ca65c3ddc89aaf1d3508f9c895422995cc72657",
         "url": "https://github.com/Hexphase/BimmerVision/releases/download/v0.2.78/bimmervision-recorder@0.2.78.tgz"
+      },
+      "texts": {
+        "ru": {
+          "title": "BimmerVision Recorder",
+          "description": "Требуется услуга записи для BimmerVision. Настраивает этот автомобиль автоматически; никогда не включает учетные данные другого автомобиля."
+        }
       }
     },
     {
@@ -545,6 +659,12 @@
         "shared": [
           "tools/fetch_release.py"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Blackjack",
+          "description": "Казино-блэкджек на игровые кредиты, нарисованный графическим рендерером с частотой 60 кадров в секунду: фетровый стол с кожаным поручением, карты, раздаваемые из шуза, фишки, шесть колод, 3 к 2, дабл, сплит, страховка, подсказка по стратегии, статистика. Контроллер iDrive или сенсорный. Только припаркованный."
+        }
       }
     },
     {
@@ -574,7 +694,13 @@
           "apps/_sources/idrive7-apps/kit"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Brake Test",
+          "description": "Тормозной путь 100-0 и 200-0, пиковое замедление и отслеживание затухания торможения."
+        }
+      }
     },
     {
       "id": "aref_carcare",
@@ -617,7 +743,13 @@
       },
       "mguNeeds": [
         "renderer"
-      ]
+      ],
+      "texts": {
+        "ru": {
+          "title": "Car Care",
+          "description": "Ваши собственные интервалы обслуживания, кроме BMW: моторное масло (по умолчанию 3000 миль), свечи зажигания, катушки, дифференциал, раздаточная и трансмиссионная жидкость, тормозная жидкость, воздушный и салонный фильтры, в зависимости от того, сколько осталось. Сделано сегодня, записывает одометр и дату; Выполнено ранее устанавливает прежнюю службу. Он никогда не сбрасывает напоминания о сервисном обслуживании BMW, поэтому бесплатное обслуживание у дилера по-прежнему наступает в соответствии с графиком BMW. Только для чтения в сторону автомобиля."
+        }
+      }
     },
     {
       "id": "aref_explorer",
@@ -660,7 +792,13 @@
       },
       "mguNeeds": [
         "renderer"
-      ]
+      ],
+      "texts": {
+        "ru": {
+          "title": "Car Explorer",
+          "description": "Находит службы головного устройства, относящиеся к функциям автомобиля (внешнее освещение, указание маршрута и расчетное время прибытия, положение GPS, текущий момент воспроизведения, климат, освещение, двери, топливо) в каталоге интерфейса и показывает, что предлагает каждый из них. Записывает все в explorer-report.txt, на основе которого создаются новые приложения. Только чтение: он читает два файла платформы и ничего не отправляет в машину. Для разработчиков и любопытных владельцев."
+        }
+      }
     },
     {
       "id": "aref_carlyrics",
@@ -703,7 +841,13 @@
       },
       "mguNeeds": [
         "renderer"
-      ]
+      ],
+      "texts": {
+        "ru": {
+          "title": "Car Lyrics",
+          "description": "Синхронизация текстов песен для всего, что играет в автомобиле: Apple Music через CarPlay, Bluetooth или USB, Spotify не требуется. Полноэкранная страница, нарисованная как у Apple Music: обложка альбома размыта сзади, обложка и строка прогресса слева, а текст скользит построчно справа, синхронизируясь с песней с собственных часов автомобиля. Тексты взяты из LRCLIB, иллюстрации взяты из поиска Apple в iTunes. На вкладке «Датчик» показано, что сообщает автомобиль. Только для чтения в сторону автомобиля. Нужен доступ в Интернет через восходящий канал Магазина."
+        }
+      }
     },
     {
       "id": "aref_carwatch",
@@ -736,7 +880,13 @@
       },
       "version": "0.1.3",
       "title": "Car Watch",
-      "description": "Misfire Watch, Fault Watch and Drive Log in one app that starts with the car: every misfire per cylinder with the conditions, a timeline of fault codes from every control unit, and every drive's numbers (distance, top speed, 0-60, g, oil and coolant). One process instead of three. On first start it brings over the old apps' history. Read-only."
+      "description": "Misfire Watch, Fault Watch and Drive Log in one app that starts with the car: every misfire per cylinder with the conditions, a timeline of fault codes from every control unit, and every drive's numbers (distance, top speed, 0-60, g, oil and coolant). One process instead of three. On first start it brings over the old apps' history. Read-only.",
+      "texts": {
+        "ru": {
+          "title": "Car Watch",
+          "description": "Наблюдение за пропусками зажигания, наблюдение за неисправностями и журнал вождения в одном приложении, которое начинается с автомобиля: все пропуски зажигания на цилиндр с указанием условий, временная шкала кодов неисправностей от каждого блока управления и номера каждой поездки (расстояние, максимальная скорость, 0–60, g, масло и охлаждающая жидкость). Один процесс вместо трех. При первом запуске сохраняется история старых приложений. Только для чтения."
+        }
+      }
     },
     {
       "id": "mdq_carlink",
@@ -766,6 +916,12 @@
         "shared": [
           "tools/fetch_release.py"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "CarLink (experimental)",
+          "description": "Экспериментальный. Следующий поворот из HudHud или Google Maps на вашем телефоне, в центре комбинации приборов и в виде виджета на главном экране, отправленного приложением для телефона CarLink. Когда автомобиль находится в точке доступа телефона (восходящий канал Wi-Fi Магазина), автомобиль звонит на телефон; при подключении к Wi-Fi или USB-модему автомобиля телефон звонит в машину. Демо показывает это без телефона. Требуется кластерный рендеринг из источника robertnisipeanu/idrive-apps."
+        }
       }
     },
     {
@@ -783,7 +939,13 @@
         "vlad-carplay-mirror": "0.1.3",
         "app-privacy": "0.1.0"
       },
-      "version": "0.1.3"
+      "version": "0.1.3",
+      "texts": {
+        "ru": {
+          "title": "CarPlay Map Mirror",
+          "description": "Waze/Apple Maps/Google Maps из панели управления CarPlay в кластер. Экспериментально на X3."
+        }
+      }
     },
     {
       "id": "vlad-carplay-mirror",
@@ -799,6 +961,12 @@
       "requires": {
         "mgu-deploy": "0.7.0",
         "cluster-render": "0.3.7"
+      },
+      "texts": {
+        "ru": {
+          "title": "CarPlay Map Mirror service",
+          "description": "Отражает карту панели управления CarPlay; нет патча прошивки CarPlay. Включите его из сопутствующего приложения."
+        }
       }
     },
     {
@@ -815,7 +983,13 @@
         "mgu-deploy": "0.6.3",
         "cluster-render": "0.2.0"
       },
-      "uninstallable": true
+      "uninstallable": true,
+      "texts": {
+        "ru": {
+          "title": "CarPlay Map Producer",
+          "description": "Захватывает поток карты CarPlay и отправляет его на кластерный рендеринг для отображения на совместимой комбинации приборов."
+        }
+      }
     },
     {
       "id": "carplay_map_toggle",
@@ -831,7 +1005,13 @@
       "mguHmi": [
         "ID7"
       ],
-      "uninstallable": true
+      "uninstallable": true,
+      "texts": {
+        "ru": {
+          "title": "CarPlay Map Toggle",
+          "description": "Включает или отключает поток карт CarPlay на комбинации приборов для совместимых систем ID7."
+        }
+      }
     },
     {
       "id": "vizualyse_cast",
@@ -858,7 +1038,13 @@
         "vizualyse-cast": "0.4.0"
       },
       "path": "apps/_release/vizualyse_cast",
-      "manifest": "app.json"
+      "manifest": "app.json",
+      "texts": {
+        "ru": {
+          "title": "Cast",
+          "description": "Трансляция в кластер: показывает ссылку на телефон и QR-код для службы трансляции, ее статус и воспроизводит последний поток в кластере, HUD или медиа-консоли."
+        }
+      }
     },
     {
       "id": "vizualyse-cast",
@@ -882,7 +1068,13 @@
       "mguHmi": [
         "ID7"
       ],
-      "uninstallable": true
+      "uninstallable": true,
+      "texts": {
+        "ru": {
+          "title": "Cast to cluster",
+          "description": "Воспроизводит URL-адрес потока с вашего телефона на комбинации приборов, HUD или медиаконсоли со звуком через динамики: отсканируйте QR-код, вставьте URL-адрес, выберите, куда он пойдет. При включенном крючке 111 также собственный второй экран CarPlay (карта кластера) на кластере или HUD. Управление тоже сенсорное на центральном экране, на стоянке или за рулём, где установлен mgu-render."
+        }
+      }
     },
     {
       "id": "mx_classic_cluster",
@@ -910,7 +1102,13 @@
           "apps/_sources/idrive7-apps/kit/localization"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Classic Cluster",
+          "description": "Пользовательские датчики на комбинации приборов: стиль Arc (один тахометр, большие показания) и стиль Tech (два циферблата)."
+        }
+      }
     },
     {
       "id": "climate-comfort",
@@ -945,7 +1143,13 @@
           "apps/_sources/collection-dzooky-bmrmodz-f141b7fb7476/LICENSE"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Climate Comfort",
+          "description": "Предварительный просмотр разработки. Предварительный обзор разработки правил подогрева сидений, вентиляции сидений и обогрева рулевого колеса для BMW iDrive 7."
+        }
+      }
     },
     {
       "id": "owner_cluster_control",
@@ -973,7 +1177,13 @@
           "apps/_sources/efzer-idrive7-cluster/kit"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Cluster",
+          "description": "Кастомная приборка: центральная область с виджетами (шины, двигатель, 0–100, музыка, карта) и редактором композиции"
+        }
+      }
     },
     {
       "id": "cluster_lyrics",
@@ -1006,7 +1216,13 @@
         ]
       },
       "manifest": "app.json",
-      "description": "Shows the synchronised lyrics of the song playing on your Spotify account, optionally in the instrument cluster's map window instead of the Waze map."
+      "description": "Shows the synchronised lyrics of the song playing on your Spotify account, optionally in the instrument cluster's map window instead of the Waze map.",
+      "texts": {
+        "ru": {
+          "title": "Cluster Lyrics",
+          "description": "Показывает синхронизированный текст песни, воспроизводимой в вашей учетной записи Spotify, при необходимости в окне карты комбинации приборов вместо карты Waze."
+        }
+      }
     },
     {
       "id": "cluster_metrics",
@@ -1030,6 +1246,12 @@
         "shared": [
           "tools/prebuilt.js"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Cluster Metrics",
+          "description": "Эффективность в реальном времени, процент заряда аккумулятора гибридного автомобиля, температура трансмиссии, передача в положении D, виджет «Медиа/зарядка/поездка» на правом крыле, пошаговая навигация HUD и индикатор гидравлического тормоза DSC в реальном времени для BMW iDrive 7"
+        }
       }
     },
     {
@@ -1046,7 +1268,13 @@
       "requires": {
         "mgu-deploy": "0.4.0"
       },
-      "uninstallable": true
+      "uninstallable": true,
+      "texts": {
+        "ru": {
+          "title": "Cluster renderer",
+          "description": "Рисует слои каждого приложения на приборной панели и HUD, разделяя слоты дисплея и один бюджет загрузки."
+        }
+      }
     },
     {
       "id": "perea_cluster_themes",
@@ -1074,7 +1302,13 @@
           "apps/_sources/alexpereap-idrive7-apps/shared"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Cluster Themes",
+          "description": "Перерисовывается приборная панель: гоночная приборная панель GT3, M-style, M view, Vector (с музыкальной панелью), Sport, Minimal, Track, Drag, Rally, Retro 80s, Cruise, Dyno (панели показаний цвета BMW) или Ribbon (с праздничными выпусками), с огнями переключения передач, наддувом, температурой, шинами, G-метром и таймером 0–60."
+        }
+      }
     },
     {
       "id": "iteriodev-comfort",
@@ -1139,7 +1373,13 @@
       "restart": [
         "iteriodev-comfort.service"
       ],
-      "path": "upstream/iterio-car-apps/tools/iteriodev-comfort"
+      "path": "upstream/iterio-car-apps/tools/iteriodev-comfort",
+      "texts": {
+        "ru": {
+          "title": "Comfort",
+          "description": "Сервис, лежащий в основе приложений Ambient Light и Seats: любой цвет окружающего освещения (для каждой зоны), перемещение передних сидений, три памяти на одно сиденье, функция «Джентльмен» (пассажирское сиденье убрано и назад) и легкий выход для обоих передних сидений (в собственное положение выхода, когда дверь открывается, когда кто-то сидит на сиденье, назад, когда дверь закрыта: водитель с включенным автомобилем, пассажир на месте; рулевая колонка водителя также с электроприводом). Через собственный кузов и модули сидений автомобиля; сиденья двигаются на любой скорости, освобождают место, удобный выход и рулевая колонка только стоя."
+        }
+      }
     },
     {
       "id": "mgu-inputgate",
@@ -1154,6 +1394,12 @@
       "path": "tools/_packages/mgu-inputgate",
       "requires": {
         "mgu-deploy": "0.3.2"
+      },
+      "texts": {
+        "ru": {
+          "title": "Controller gate",
+          "description": "Позволяет приложениям использовать контроллер iDrive (вкладки, кнопки страниц, настройки, Doom); загружается в HMI при следующем запуске (iDrive 7 и iDrive 8)"
+        }
       }
     },
     {
@@ -1183,7 +1429,13 @@
           "apps/_sources/namels-mgu-apps-full/tools"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Custom Cluster",
+          "description": "Парковочные тесты только для KOMBI с выбранной компоновкой и надежная текстовая диагностика."
+        }
+      }
     },
     {
       "id": "mgu-cluster-net",
@@ -1195,7 +1447,13 @@
       "mguHmi": [
         "ID7"
       ],
-      "requires": {}
+      "requires": {},
+      "texts": {
+        "ru": {
+          "title": "Custom Cluster Phone Port",
+          "description": "Открывает TCP 18977 на wlan_bridge для ссылки состояния телефона пользовательского кластера, только пока эта ссылка прослушивается."
+        }
+      }
     },
     {
       "id": "custom_hud",
@@ -1222,6 +1480,12 @@
           "apps/_sources/james10424-idrive7-custom/kit",
           "apps/_sources/james10424-idrive7-custom/shared"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Custom HUD",
+          "description": "Скорость, передача, рычаг переключения передач, наддув, масло и охлаждающая жидкость на лобовом стекле в интерфейсе Classic, M или Night."
+        }
       }
     },
     {
@@ -1251,7 +1515,13 @@
           "apps/_sources/woody-apps/kit"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Dashcam",
+          "description": "Видеорегистратор BMW в качестве видеорегистратора: во время вождения он сохраняет записи со всех камер и копирует каждую из них на USB-накопитель, освобождая место для самых старых записей. В лабораторном режиме отображается видеобуфер в реальном времени и время каждого сохранения. Требуется включить Drive Recorder BMW."
+        }
+      }
     },
     {
       "id": "woodr-dashkeep",
@@ -1265,7 +1535,13 @@
       ],
       "requires": {},
       "optional": true,
-      "uninstallable": true
+      "uninstallable": true,
+      "texts": {
+        "ru": {
+          "title": "Dashcam clip keeper",
+          "description": "Сохраняет записи с видеорегистратора в автомобиле после того, как штатный рекордер удалил их (жесткие ссылки, без копий; сначала самые старые). Используется приложением Dashcam."
+        }
+      }
     },
     {
       "id": "woodr_devhud",
@@ -1293,7 +1569,13 @@
           "apps/_sources/woody-apps/kit"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Dev HUD",
+          "description": "Индикаторы выполнения на проекционном дисплее во время работы с автомобилем: установки из магазина, заряд аккумулятора, сеть и любые индикаторы, передаваемые с ноутбука. Скрыт во время вождения. Только для чтения."
+        }
+      }
     },
     {
       "id": "f44_traffic_diag",
@@ -1322,7 +1604,13 @@
           "apps/_sources/idrive7-apps/kit/localization"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Diagnostic panneaux F44",
+          "description": "Поиск панелей и световых интерфейсов только для чтения"
+        }
+      }
     },
     {
       "id": "woodr_diag",
@@ -1350,7 +1638,13 @@
           "apps/_sources/woody-apps/kit"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Diagnostics",
+          "description": "Доступный только для чтения обзор автомобиля: какие блоки управления отвечают, аккумулятор 12 В, шины, текущие значения и сервисные записи. Он только читает: никакой очистки, никакого кодирования, ничего не записывается ни в один блок управления."
+        }
+      }
     },
     {
       "id": "doom",
@@ -1379,7 +1673,13 @@
           "apps/_sources/idrive7-apps/kit"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Doom",
+          "description": "Doom (Freedoom: Фаза 1) на iDrive. Главное меню со всеми настройками; игра прорисована в полном разрешении на весь экран, на контроллере; BACK возвращает в меню и сохраняет"
+        }
+      }
     },
     {
       "id": "dpf_monitor",
@@ -1417,7 +1717,13 @@
         ]
       },
       "manifest": "app.json",
-      "description": "View live DPF sensor data and recorded regeneration history from the engine control unit."
+      "description": "View live DPF sensor data and recorded regeneration history from the engine control unit.",
+      "texts": {
+        "ru": {
+          "title": "DPF Monitor",
+          "description": "Просмотр данных датчика DPF в реальном времени и записанной истории регенерации из блока управления двигателем."
+        }
+      }
     },
     {
       "id": "dpf_id7",
@@ -1445,7 +1751,13 @@
         ],
         "output": "apps/_sources/giuseppe-mgu-apps/vendor/idrive7-apps/dist/{id}@{version}.tgz"
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "DPF Monitoring",
+          "description": "Сажевый фильтр в образе iDrive 7: нагрузка по саже и золе, регенерации (действующая, прерывистая, история), перепад давления и температуры выхлопных газов дизельного агрегата (DDE), только для чтения"
+        }
+      }
     },
     {
       "id": "dpf",
@@ -1483,7 +1795,13 @@
         ],
         "output": "apps/_sources/collection-dzooky-bmrmodz-f141b7fb7476/dist/{id}@{version}.tgz"
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "DPF Status",
+          "description": "Мониторинг состояния сажевого фильтра только для чтения"
+        }
+      }
     },
     {
       "id": "draggy",
@@ -1512,7 +1830,13 @@
           "apps/_sources/idrive7-apps/kit"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Drag Timer",
+          "description": "Таймер 0–100, 100–200 и 1/4 мили с лучшим временем"
+        }
+      }
     },
     {
       "path": "apps/_sources/c365-mgu-drive/apps/c365_drive",
@@ -1547,6 +1871,12 @@
       ],
       "requires": {
         "mgu-render": "0.6.24"
+      },
+      "texts": {
+        "ru": {
+          "title": "Drive",
+          "description": "Скорость, передача, масло и охлаждающая жидкость, а также поездка с момента открытия приложения."
+        }
       }
     },
     {
@@ -1584,7 +1914,13 @@
           "apps/_sources/collection-alexp50-bmw-apps-4fb5a5dba1ec/LICENSE"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Drive HUD",
+          "description": "Полноэкранное управление HUD: стрелки поворота, индикаторы спортивной передачи/об/мин/переключения передач и прогрев двигателя."
+        }
+      }
     },
     {
       "id": "clucraft_plex",
@@ -1611,7 +1947,13 @@
           "apps/_sources/clucraft-plex/kit"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Drive-In",
+          "description": "Фильмы и сериалы вашего собственного Plex Media Server на центральном экране: продолжайте смотреть недавно добавленные постеры, сезоны и эпизоды каждой библиотеки, поиск и полноэкранный проигрыватель с индикатором выполнения, который можно перетаскивать. Войдите в систему один раз с помощью кода на странице plex.tv/link на своем телефоне: в автомобиле пароль не вводится, и вход в систему остается на головном устройстве этого автомобиля, а не в приложении. На снимке показано время стоянки (настройка с оговоркой об отказе от ответственности позволяет пассажиру наблюдать во время вождения); звук воспроизводится через динамики автомобиля; пропуск руля движется по фильму. Неофициальный клиент, не связанный с Plex. Требуется служба Drive-In и графический процессор из Магазина."
+        }
+      }
     },
     {
       "id": "clucraft-plex",
@@ -1627,7 +1969,13 @@
         "mgu-deploy": "0.7.0",
         "mgu-uplink": "0.7.0"
       },
-      "uninstallable": true
+      "uninstallable": true,
+      "texts": {
+        "ru": {
+          "title": "Drive-In service",
+          "description": "Для приложения Drive-In: фильмы и сериалы собственного Plex Media Server на головном устройстве. Поток сервера (H.264 с AAC, как HLS) декодируется на графическом процессоре в файл кадра mgu-render (приложение показывает его) и воспроизводится на входе CarLife SmartXbar. Войдите в систему один раз, используя код ссылки Plex (plex.tv/link на вашем телефоне): в автомобиле пароль не вводится, а токен учетной записи хранится только на этом головном устройстве (корневой, 0600), а не в приложении или его репозитории. Его Интернет осуществляется через mgu-uplink, только как uid 13271; игрок бежит как никто. Создан на основе сервиса amn-iptv и tvh-плеера (GPL-3.0 или более поздней версии)."
+        }
+      }
     },
     {
       "id": "aref_drivelog",
@@ -1660,7 +2008,13 @@
       },
       "version": "0.3.2",
       "title": "Drive Log",
-      "description": "Replaced by Car Watch (install it, then remove this app). Records every drive in the background: distance, time moving, top speed, best 0-60 mph, peak rpm, the most acceleration, braking and cornering g, and the highest oil and coolant temperatures. Compare with Dragy (off by default): enter a Dragy's time after a run, and after 3 runs every 0-60 also shows a Dragy-adjusted time. History, 0-60 runs and Save CSV. Read-only. Starts with the car."
+      "description": "Replaced by Car Watch (install it, then remove this app). Records every drive in the background: distance, time moving, top speed, best 0-60 mph, peak rpm, the most acceleration, braking and cornering g, and the highest oil and coolant temperatures. Compare with Dragy (off by default): enter a Dragy's time after a run, and after 3 runs every 0-60 also shows a Dragy-adjusted time. History, 0-60 runs and Save CSV. Read-only. Starts with the car.",
+      "texts": {
+        "ru": {
+          "title": "Drive Log",
+          "description": "Заменено на Car Watch (установите его, затем удалите это приложение). Записывает каждую поездку в фоновом режиме: расстояние, время движения, максимальную скорость, максимальную скорость 0–60 миль в час, пиковые обороты, наибольшее ускорение, торможение и повороты g, а также самые высокие температуры масла и охлаждающей жидкости. Сравните с Dragy (выключено по умолчанию): введите время Dragy после забега, и после 3 забегов каждые 0–60 также отображается время, скорректированное Dragy. История, пробеги 0–60 и сохранение CSV. Только для чтения. Начинается с автомобиля."
+        }
+      }
     },
     {
       "id": "oap-driverecorder-next",
@@ -1691,7 +2045,13 @@
         "renderer"
       ],
       "path": "apps/_release/oap-driverecorder-next",
-      "manifest": "app.json"
+      "manifest": "app.json",
+      "texts": {
+        "ru": {
+          "title": "Drive Recorder",
+          "description": "Просмотр и управление записями видеорегистратора автомобиля. Наличие функций зависит от комплектации и версии ПО."
+        }
+      }
     },
     {
       "id": "iteriodev-drplay",
@@ -1786,7 +2146,13 @@
         "iteriodev-drplay.service",
         "iteriodev-driverec-rx.service"
       ],
-      "path": "upstream/iterio-car-apps/tools/iteriodev-drplay"
+      "path": "upstream/iterio-car-apps/tools/iteriodev-drplay",
+      "texts": {
+        "ru": {
+          "title": "Drive Recorder player",
+          "description": "Воспроизводит и управляет клипами Drive Recorder для приложения Drive Recorder: изображение через рендеринг графического процессора, миниатюры, блокировка, удаление, замена самых старых клипов размером 4 ГБ, копирование на USB (весь клип или одна камера в формате MP4 с указанием даты, времени и скорости); на iDrive 7 и 8 оно также запускает приложение Drive Recorder при каждом запуске автомобиля, когда включен параметр «Запуск с автомобилем» (1.2.6)."
+        }
+      }
     },
     {
       "id": "clucraft_jellyfin",
@@ -1813,7 +2179,13 @@
           "apps/_sources/clucraft-jellyfin/kit"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Drivefin",
+          "description": "Фильмы и сериалы вашего собственного сервера Jellyfin на центральном экране: продолжайте смотреть недавно добавленные постеры каждой библиотеки, сезоны и серии, поиск и полноэкранный проигрыватель с индикатором выполнения, который можно перетаскивать. Введите адрес своего сервера один раз и войдите в систему с помощью Quick Connect — кода, который вы вводите в Jellyfin, в который вы уже вошли: в автомобиле пароль не вводится, и вход в систему остается на головном устройстве этого автомобиля, а не в приложении. На снимке показано время стоянки (настройка с оговоркой об отказе от ответственности позволяет пассажиру наблюдать во время вождения); звук воспроизводится через динамики автомобиля; пропуск руля движется по фильму. Неофициальный клиент, не связанный с проектом Jellyfin. Требуется сервис Drivefin и средство рендеринга графического процессора из Магазина."
+        }
+      }
     },
     {
       "id": "clucraft-jellyfin",
@@ -1829,7 +2201,13 @@
         "mgu-deploy": "0.7.0",
         "mgu-uplink": "0.7.0"
       },
-      "uninstallable": true
+      "uninstallable": true,
+      "texts": {
+        "ru": {
+          "title": "Drivefin service",
+          "description": "Для приложения Drivefin: фильмы и сериалы собственного сервера Jellyfin на головном устройстве. Поток сервера (H.264 с AAC, как HLS) декодируется на графическом процессоре в файл кадра mgu-render (приложение показывает его) и воспроизводится на входе CarLife SmartXbar. Войдите в систему с помощью быстрого подключения Jellyfin (код, который вы вводите в Jellyfin, в который вы уже вошли): в автомобиле пароль не вводится, и токен этого автомобиля хранится только на этом головном устройстве (root, 0600), а не в приложении или его репозитории. Интернет у него идет через mgu-uplink, только uid 13272; игрок бежит как никто. Создан на основе сервиса amn-iptv и tvh-плеера (GPL-3.0 или более поздней версии)."
+        }
+      }
     },
     {
       "id": "driver_profiles",
@@ -1854,6 +2232,12 @@
           "apps/_sources/sergey-olefir-f30-cluster/kit",
           "apps/_sources/sergey-olefir-f30-cluster/shared"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Driver Profiles",
+          "description": "Профили водителя автомобиля: гость, камердинер и семь личных слотов с их данными; добавьте локальный (оффлайн) профиль, переименуйте его, скопируйте в него настройки гостя, установите его аватар (один из 15 BMW или свою собственную картинку), удалите его. Каждое написание сначала спрашивает."
+        }
       }
     },
     {
@@ -1881,6 +2265,12 @@
           "apps/_sources/markoni-e39-m5-cluster/kit",
           "apps/_sources/markoni-e39-m5-cluster/shared"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "E39 M5 Cluster (Marko DEV)",
+          "description": "Аутентичный цифровой кластер BMW E39 M5 для iDrive 7 и 8 (MGU) от Marko DEV. Имеет 5-игольную систему самотестирования при запуске, дисплей Check Control OBC, динамическую светодиодную дугу прогрева, переключатель Steptronic/DKG 7/8 скоростей и индикатор интервала обслуживания."
+        }
       }
     },
     {
@@ -1916,7 +2306,13 @@
       },
       "mguNeeds": [
         "renderer"
-      ]
+      ],
+      "texts": {
+        "ru": {
+          "title": "E85 Blend",
+          "description": "Содержание этанола в вашем баке на основании заказанных вами заправок и уровень в баке автомобиля, а также сколько литров E85 или 98 достигнет вашей цели: доливка или полный бак, шаг за шагом на заправке. Предупреждает о достижении безопасного предела вашей мелодии и отслеживает, сколько вам стоит топлива."
+        }
+      }
     },
     {
       "id": "boostline",
@@ -1944,7 +2340,13 @@
         ],
         "output": "apps/_sources/giuseppe-mgu-apps/vendor/idrive7-apps/dist/{id}@{version}.tgz"
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "ECU Live Data",
+          "description": "Данные о двигателе в реальном времени от DDE (дизель) или DME (бензин), журналы CSV, дорожный динамометрический стенд и таймер сопротивления, только для чтения."
+        }
+      }
     },
     {
       "id": "edrive",
@@ -1972,7 +2374,13 @@
           "apps/_sources/idrive7-apps/kit"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "eDrive",
+          "description": "Реальный запас хода на электротяге (подключаемые гибриды и полностью электрические автомобили, такие как iX3), мощность аккумулятора, элементы питания и климатическая мощность, состояние высоковольтной батареи (SOH) и энергия, последняя зарядка, журнал заряда, аккумулятор 12 В (заряд, напряжение, что он делает, восстановление, история) и виджет на главном экране; на мягком гибриде 48 В — аккумулятор 48 В и преобразователь постоянного тока в постоянный."
+        }
+      }
     },
     {
       "id": "eldrive",
@@ -2013,6 +2421,12 @@
           "data/extra-source-builds.json"
         ],
         "sdk": "apps/_sources/beele-eldrive/oap-sdk"
+      },
+      "texts": {
+        "ru": {
+          "title": "elDrive",
+          "description": "eDrive с полностью электрическими автомобилями (BEV, например iX3): реальный запас хода, заряд аккумулятора, мощность аккумуляторов и климат, состояние и энергия гибридного аккумулятора, последняя зарядка, журнал заряда, напряжение аккумулятора 12 В и виджет на главном экране; подключаемые гибриды и мягкие гибриды 48 В, как в eDrive"
+        }
       }
     },
     {
@@ -2042,6 +2456,12 @@
         "shared": [
           "tools/fetch_release.py"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Emby",
+          "description": "Головное устройство как цель приведения для приложения Emby для телефона: войдите в систему один раз с телефона (QR-код), затем выберите «BMW iDrive» в меню приведения Emby. Во время стоянки фильм воспроизводится на центральном экране, звук воспроизводится через динамики автомобиля; пауза, поиск и остановка с телефона. Нужен кастинговый сервис Emby."
+        }
       }
     },
     {
@@ -2064,7 +2484,13 @@
         "mgu-deploy": "0.7.0",
         "mgu-uplink": "0.7.0"
       },
-      "uninstallable": true
+      "uninstallable": true,
+      "texts": {
+        "ru": {
+          "title": "Emby cast service",
+          "description": "Для приложения Emby: головное устройство в качестве цели приведения в телефонном приложении Emby (пульт дистанционного управления Emby, как надстройка Emby для Kodi) и проигрыватель фильма: сервер отправляет H.264 до 1080p с AAC или AC-3, декодирует на графическом процессоре в файл кадра mgu-render (приложение показывает его во время парковки) и воспроизводит на входе CarLife SmartXbar. Авторизуется один раз с телефона (страница автомобильного Wi-Fi, открывающаяся по QR-коду приложения); сохраняет только токен доступа. Его интернет идет через mgu-uplink, только как uid 13101; плеер работает как никто (как приемник AirPlay Test)."
+        }
+      }
     },
     {
       "id": "aurelm_engine_care",
@@ -2090,6 +2516,12 @@
         "shared": [
           "tools/fetch_release.py"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Engine Care",
+          "description": "Часы работы PHEV B48, разделение электромобилей и ДВС, холодный запуск с трудом, двигатель работает без нагрева масла, заряд аккумулятора при запуске двигателя и настоящая деградация масла рядом с BMW CBS"
+        }
       }
     },
     {
@@ -2119,7 +2551,13 @@
           "apps/_sources/idrive7-apps/kit"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Engine Config",
+          "description": "Конфигурация двигателя для BMW MGU ID7. Выхлопная заслонка: OEM, ОТКРЫТЬ и ЗАКРЫТЬ по собственной диагностической линии автомобиля или в соответствии с режимом движения (Sport открыт, Eco Pro закрыт); удерживая время ожидания DME, Клоуз вернул обороты двигателя выше заданной. При выборе BM3 или MHD в настройках: переключение карты двигателя, бормотание, ASD и максимальное охлаждение. Экспериментально: xDrive выключается до завершения цикла зажигания (DSC LMV_FUNKTION), за собственной настройкой"
+        }
+      }
     },
     {
       "id": "lfb_enginesound",
@@ -2146,7 +2584,13 @@
           "apps/_sources/loenne007-enginesound/kit"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Engine Sound",
+          "description": "Синтезированный звук двигателя (Inline 6, V8, V12 или бас для собственного дизеля автомобиля) в динамиках автомобиля в соответствии с реальными оборотами автомобиля, передачей и нагрузкой; эксклюзив или поверх музыки"
+        }
+      }
     },
     {
       "id": "lfb-enginesound",
@@ -2161,7 +2605,13 @@
       "requires": {
         "mgu-deploy": "0.7.0"
       },
-      "uninstallable": true
+      "uninstallable": true,
+      "texts": {
+        "ru": {
+          "title": "Engine Sound service",
+          "description": "Синтезирует звук двигателя в реальном времени на основе оборотов автомобиля, передачи и нагрузки и воспроизводит его на динамиках автомобиля через SmartX; звуковые движки Simulate и Enhance (и устаревшая версия Waveguide, Replica); управляется приложением Engine Sound"
+        }
+      }
     },
     {
       "id": "adam_vitals",
@@ -2203,7 +2653,13 @@
       "description": "Boost, power, torque, gear, oil, coolant and transmission temperatures, with a warm-up guide and turbo cool-down",
       "mguNeeds": [
         "renderer"
-      ]
+      ],
+      "texts": {
+        "ru": {
+          "title": "Engine Vitals",
+          "description": "Температура наддува, мощности, крутящего момента, передачи, масла, охлаждающей жидкости и трансмиссии с руководством по прогреву и охлаждению турбонаддува."
+        }
+      }
     },
     {
       "id": "equalizer",
@@ -2233,7 +2689,13 @@
           "apps/_sources/namels-mgu-apps-full/tools"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Equalizer",
+          "description": "Экспериментальный семиполосный аудиоэквалайзер с настраиваемыми фильтрами и сохраненными пресетами."
+        }
+      }
     },
     {
       "id": "mgu-equalizer-dsp",
@@ -2245,7 +2707,13 @@
       "mguHmi": [
         "ID7"
       ],
-      "requires": {}
+      "requires": {},
+      "texts": {
+        "ru": {
+          "title": "Equalizer PCM DSP",
+          "description": "Семь параметрических фильтров PCM для явно подключенных аудиоприложений; стандартная маршрутизация CarPlay/радио не реализована"
+        }
+      }
     },
     {
       "id": "aref_eta",
@@ -2273,7 +2741,13 @@
           "apps/_sources/arefahmad-idrive7-apps-3e8e9735/apps/aref_carlyrics"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "ETA Bar",
+          "description": "Время прибытия, оставшееся время и расстояние отображаются на приборной панели с помощью Apple Maps, а Apple Maps — с помощью CarPlay. Две предустановки: пустое пространство нижней полосы (черное, дымчатое, контурное или простое) или остров вверху, который появляется из камеры внимания водителя, как Dynamic Island на iPhone, один раз или каждые 10 секунд до 5 минут. Обновления при каждом изменении маршрута. Начинается с автомобиля. Требуется инструмент рендеринга кластеров из Магазина."
+        }
+      }
     },
     {
       "id": "eva_hud",
@@ -2303,7 +2777,13 @@
           "apps/_sources/penguinduke-eva-hud/shared"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "EVA",
+          "description": "Отображение боя NERV на лобовом стекле HUD и комбинации приборов: гигантская шестерня, шкала оборотов, скорость и полноэкранные оповещения на титульной карточке."
+        }
+      }
     },
     {
       "id": "f30_cluster",
@@ -2330,6 +2810,12 @@
           "apps/_sources/sergey-olefir-f30-cluster/kit",
           "apps/_sources/sergey-olefir-f30-cluster/shared"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "F30 Cluster",
+          "description": "Темы комбинации приборов после F-серии 6WB выглядят: Comfort, Sport и Eco Pro, в зависимости от режима движения."
+        }
       }
     },
     {
@@ -2359,7 +2845,13 @@
           "apps/_sources/idrive7-apps/kit"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Fault Scanner",
+          "description": "Считайте и очистите память неисправностей каждого блока управления, а также активные сообщения системы автоматической диагностики."
+        }
+      }
     },
     {
       "id": "aref_faultwatch",
@@ -2392,7 +2884,13 @@
       },
       "version": "0.2.2",
       "title": "Fault Watch",
-      "description": "Replaced by Car Watch (install it, then remove this app). Reads every control unit's fault memory in the background every few minutes while the car is on, and keeps a timeline of what changed: new faults, faults that turn active, faults that clear. Each entry has the time and the drive at that moment (speed, gear, rpm, oil, drive mode), so an intermittent fault can be matched to when it happened. Read-only: it never clears or writes anything. Starts with the car."
+      "description": "Replaced by Car Watch (install it, then remove this app). Reads every control unit's fault memory in the background every few minutes while the car is on, and keeps a timeline of what changed: new faults, faults that turn active, faults that clear. Each entry has the time and the drive at that moment (speed, gear, rpm, oil, drive mode), so an intermittent fault can be matched to when it happened. Read-only: it never clears or writes anything. Starts with the car.",
+      "texts": {
+        "ru": {
+          "title": "Fault Watch",
+          "description": "Заменено на Car Watch (установите его, затем удалите это приложение). Считывает память неисправностей каждого блока управления в фоновом режиме каждые несколько минут, пока автомобиль включен, и сохраняет временную шкалу того, что изменилось: новые неисправности, неисправности, которые становятся активными, неисправности, которые исчезают. В каждой записи указано время и тип привода в данный момент (скорость, передача, обороты в минуту, масло, режим привода), поэтому прерывистую неисправность можно сопоставить с моментом ее возникновения. Только для чтения: он никогда ничего не очищает и не записывает. Начинается с автомобиля."
+        }
+      }
     },
     {
       "id": "perea_mhd_flex",
@@ -2418,7 +2916,13 @@
           "apps/_sources/alexpereap-idrive7-apps/shared"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Flex Fuel",
+          "description": "Содержание этанола (активный и CAN), считываемое с мигающего MHD DME по собственному диагностическому каналу автомобиля, количество топлива в баке (половинки бака DME или кластер) и количество этанола, которое нужно добавить для достижения целевой смеси; Активный циферблат также может показывать процентное содержание алкоголя в DME (22 550D). Только чтение; адреса берутся из профиля каждого семейства программ DME"
+        }
+      }
     },
     {
       "id": "noahg_fscpatcher",
@@ -2445,7 +2949,13 @@
       },
       "title": "FSC Patch",
       "description": "Patch or restore the FSC verifier.",
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "texts": {
+        "ru": {
+          "title": "FSC Patch",
+          "description": "Исправьте или восстановите верификатор FSC."
+        }
+      }
     },
     {
       "id": "mgu-fscpatch",
@@ -2459,7 +2969,13 @@
       "version": "1.0.0",
       "mguHmi": [
         "ID7"
-      ]
+      ],
+      "texts": {
+        "ru": {
+          "title": "FSC patch service",
+          "description": "Служба исправлений верификатора FSC."
+        }
+      }
     },
     {
       "id": "gforce",
@@ -2487,7 +3003,13 @@
           "apps/_sources/idrive7-apps/kit"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "G-Force",
+          "description": "Круг трения с диапазоном захвата, пиковой перегрузкой в ​​каждом направлении и записями сеансов."
+        }
+      }
     },
     {
       "id": "g21_ambient",
@@ -2516,7 +3038,13 @@
           "apps/_sources/namels-mgu-apps-full/tools"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "G21 Ambient Lighting",
+          "description": "Выбирайте цвета окружающего освещения, настраивайте зоны и сохраняйте настройки. Управление цветом автомобиля является экспериментальным."
+        }
+      }
     },
     {
       "id": "g21_wheelheat",
@@ -2545,7 +3073,13 @@
           "apps/_sources/namels-mgu-apps-full/tools"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "G21 Heating Comfort",
+          "description": "Автоматический обогрев сидений и рулевого колеса с обнаружением блока управления (BDC или модулей сидений), регулируемыми настройками, ручным управлением и журналами диагностики. Бета."
+        }
+      }
     },
     {
       "id": "mgu_gamesnacks",
@@ -2567,6 +3101,12 @@
         "shared": [
           "upstream/studio-gamesnacks/kit"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "GameSnacks",
+          "description": "Каталог мини-игры (превью)"
+        }
       }
     },
     {
@@ -2579,7 +3119,13 @@
       "mguHmi": [
         "ID7"
       ],
-      "requires": {}
+      "requires": {},
+      "texts": {
+        "ru": {
+          "title": "GameStation Phone Port",
+          "description": "Открывает TCP 18878 на wlan_bridge для контроллеров телефона GameStation, только пока GameStation прослушивает"
+        }
+      }
     },
     {
       "id": "rubenrios_gearhud",
@@ -2606,7 +3152,13 @@
           "apps/_sources/rubenrios-gearhud/kit"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "GearHUD",
+          "description": "Включенная передача (D3, S4, M2) в HUD, в рамке или в обоих, с нужным вам цветом и другим для S и M."
+        }
+      }
     },
     {
       "id": "gif_home",
@@ -2642,6 +3194,12 @@
       "requires": {
         "idrive7-renderd": "2.1.7",
         "mgu-inputgate": "1.0.0"
+      },
+      "texts": {
+        "ru": {
+          "title": "GIF Home",
+          "description": "Анимированный виджет GIF на главном экране со встроенной анимацией и возможностью загрузки на телефон с помощью QR-кода."
+        }
       }
     },
     {
@@ -2660,7 +3218,13 @@
         "ID8"
       ],
       "path": "apps/_sources/idrive7-apps/kit/renderd/prebuilt",
-      "provides": "renderer"
+      "provides": "renderer",
+      "texts": {
+        "ru": {
+          "title": "GPU renderer",
+          "description": "Собственный графический процессор приложений (mgu-render): рисует их со скоростью 60 кадров в секунду, наряду с рендерером из магазина MGU; устанавливается вместе с приложениями (iDrive 7 и iDrive 8)"
+        }
+      }
     },
     {
       "id": "green_light_alert",
@@ -2696,7 +3260,13 @@
           "apps/_sources/collection-alexp50-bmw-apps-4fb5a5dba1ec/LICENSE"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Green Light Alert",
+          "description": "Отслеживает необработанный сигнал камеры светофора KAFAS, используя проверенный сигнал дисплея BMW в качестве резервного варианта."
+        }
+      }
     },
     {
       "id": "woodr_hass",
@@ -2725,7 +3295,13 @@
           "apps/_sources/woody-apps/kit"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Home Assistant",
+          "description": "Ваш дом на центральном экране через Car Relay: гаражные ворота, замок входной двери и камера дверного звонка на комбинации приборов. Сопряжается с QR-кодом, отображается только тогда, когда ваш телефон находится в машине, и не имеет жетона Home Assistant."
+        }
+      }
     },
     {
       "id": "hotspot_studio",
@@ -2762,7 +3338,13 @@
           "apps/_sources/collection-alexp50-bmw-apps-4fb5a5dba1ec/LICENSE"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Hotspot Studio",
+          "description": "Предоставляет интернет-прокси Huawei в точке доступа BMW и по запросу открывает одноклиентскую ретрансляцию ENET по времени."
+        }
+      }
     },
     {
       "id": "hotspot-studio-helper",
@@ -2779,7 +3361,13 @@
         "mgu-python": "1.0.2",
         "mgu-uplink": "0.7.3"
       },
-      "uninstallable": true
+      "uninstallable": true,
+      "texts": {
+        "ru": {
+          "title": "Hotspot Studio helper",
+          "description": "Совместно использует восходящий канал MGU LTE с точкой доступа BMW и обеспечивает защищенный одноклиентский шлюз ENET."
+        }
+      }
     },
     {
       "id": "woodr_hud",
@@ -2808,7 +3396,13 @@
           "apps/_sources/woody-apps/kit"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "HUD",
+          "description": "Меню на проекционном дисплее работало с руля: все приложения переключаются и выбираются в одном ролике, а нажатие меняет одно, пока меню остается открытым. Полоса оборотов в верхней части дисплея меняет цвет и мигает в момент переключения, а также песня, которую CarPlay воспроизводит, пока осталось время. Только чтение: сигналы на входе, пиксели на выходе."
+        }
+      }
     },
     {
       "id": "idrive_hud_widgets",
@@ -2835,7 +3429,13 @@
       },
       "path": "apps/_sources/bimmer-lab-apps/apps/idrive_hud_widgets",
       "manifest": "app.json",
-      "description": "Gear, shift lights, boost, oil, coolant and intake temperatures, a G-meter, trip figures and the song playing on the windshield HUD, in Classic, M or Night themes"
+      "description": "Gear, shift lights, boost, oil, coolant and intake temperatures, a G-meter, trip figures and the song playing on the windshield HUD, in Classic, M or Night themes",
+      "texts": {
+        "ru": {
+          "title": "HUD Widgets",
+          "description": "Передача, освещение переключения передач, наддув, температура масла, охлаждающей жидкости и впуска, G-метр, цифры пробега и песня, играющая на лобовом стекле, в классических темах, M или Night."
+        }
+      }
     },
     {
       "id": "aurelm_hybrid_cost",
@@ -2861,6 +3461,12 @@
         "shared": [
           "tools/fetch_release.py"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Hybrid Cost",
+          "description": "Калькулятор эксплуатационных расходов PHEV: стоимость электромобиля и бензина на 100 км в 11 валютах, динамическое распределение крутящего момента, экономия поездок и редактор цен на топливо и электричество"
+        }
       }
     },
     {
@@ -2886,6 +3492,12 @@
         "shared": [
           "tools/prebuilt.js"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "iDrive Monitor",
+          "description": "Загрузка ЦП, памяти и графики головного устройства, а также короткое всплывающее окно, когда iDrive не хватает их (ЦП занят в течение 30 секунд, мало свободной памяти, приложения близки к пределу памяти). Начинается с головного устройства; нет всплывающего окна наоборот."
+        }
       }
     },
     {
@@ -2911,6 +3523,12 @@
         "shared": [
           "tools/prebuilt.js"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "idv7lol",
+          "description": "Свой макет на всей комбинации приборов: темы, созданные с помощью idv7lol Studio, нарисованные самой комбинацией приборов"
+        }
       }
     },
     {
@@ -2939,7 +3557,13 @@
           "apps/_sources/woody-apps/kit"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Input Lab",
+          "description": "Показывает, какие команды рулевого колеса, подрулевого переключателя, консоли и жестов видит головное устройство в реальном времени, чтобы приложения могли их использовать. Только слушает: в машину ничего не отправляется."
+        }
+      }
     },
     {
       "id": "amn_iptv",
@@ -2966,7 +3590,13 @@
           "apps/_sources/m850i-amn-idrive7-apps/kit"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "IPTV",
+          "description": "Прямые телеканалы, фильмы и сериалы из вашей собственной учетной записи IPTV Xtream Codes на центральном экране в стиле УВЧ: избранное с тем, что сейчас идет, телегид, каждая категория, поиск и полноэкранный плеер с гидом и списком каналов поверх картинки. Войдите в систему один раз со своего телефона (QR-код): логин останется на головном устройстве этого автомобиля, а не в приложении. На снимке показано время стоянки (настройка позволяет пассажиру наблюдать во время вождения); звук воспроизводится через динамики автомобиля; Пропуск руля меняет канал. Требуется служба IPTV и рендеринг графического процессора из Магазина."
+        }
+      }
     },
     {
       "id": "amn-iptv",
@@ -2982,7 +3612,13 @@
         "mgu-deploy": "0.7.0",
         "mgu-uplink": "0.7.0"
       },
-      "uninstallable": true
+      "uninstallable": true,
+      "texts": {
+        "ru": {
+          "title": "IPTV service",
+          "description": "Для приложения IPTV: прямые трансляции каналов, фильмов и сериалов из вашей собственной учетной записи IPTV Xtream Codes на головном устройстве. Поток MPEG-TS канала декодируется на графическом процессоре в файл кадра mgu-render (приложение показывает его) и воспроизводится на входе CarLife SmartXbar. Авторизуйтесь один раз с телефона (страница автомобильного Wi-Fi, открывающаяся по QR-коду приложения); сервер, пользователь и пароль хранятся только на этом головном устройстве (root, 0600), а не в приложении или его репозитории. Его интернет идет через mgu-uplink, только как uid 13161; игрок бежит как никто. На основе сервиса TVH Player и tvh-плеера Aurelmarius (GPL-3.0 или новее)."
+        }
+      }
     },
     {
       "id": "kombikraft",
@@ -3006,6 +3642,12 @@
         "shared": [
           "tools/prebuilt.js"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "KombiKraft Lab — Offline prototype",
+          "description": "Экспериментальное приложение с собственными настройками. Нет версии, подтвержденной транспортным средством; Внедрение заводского меню, рендеринг HUD и активация скина KOMBI остаются недоступными."
+        }
       }
     },
     {
@@ -3031,6 +3673,12 @@
         "shared": [
           "tools/prebuilt.js"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "KombiKraft Themes",
+          "description": "F40 M Round в тестовом стиле с зеркальными главными циферблатами, цифрами мини-приборов BMW и затененными сегментированными кольцами. Эта сборка скрывает значок заводской модели за значком M Round. Выбирайте, когда припаркованы. Покрытие значков ожидает проверки на автомобиле."
+        }
       }
     },
     {
@@ -3055,6 +3703,12 @@
         "shared": [
           "tools/fetch_release.py"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Lap Record",
+          "description": "Гонка на время на трассе, вид сверху, камера на машине: ручка — это руль, круг за кругом против вашего лучшего и его призрака, разрыв в реальном времени, сектора фиолетового, зеленого и желтого цвета. Две трассы, бордюры, гравий, стенки из покрышек, трибуны, дым и следы от покрышек. Графический рендерер. Только припаркованный."
+        }
       }
     },
     {
@@ -3084,7 +3738,13 @@
           "apps/_sources/woody-apps/kit"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Launch",
+          "description": "Таймер запуска в стиле перетаскивания: этапы, дерево обратного отсчета и полный временной сдвиг (реакция, от 60 футов до 1 мили, 0–60, 60–130 и более) с историей ваших пробежек и журналом данных каждого из них (скорость, обороты, передача, тяга, оценка пробуксовки колес). Дерево и пробег также отображаются на комбинации приборов и проекционном дисплее. Он только измеряет: вооружается и ничего не меняет на машине. Только закрытые поля и частная земля."
+        }
+      }
     },
     {
       "id": "light_flasher",
@@ -3109,6 +3769,12 @@
           "apps/_sources/namels-mgu-apps-full/kit",
           "apps/_sources/namels-mgu-apps-full/tools"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Light Flasher",
+          "description": "Компактное управление паркованной вспышкой с дополнительным рычажным триггером в положении P (также при закрытии приложения через автозапуск), одна страница диагностики, запрошенные интервалы 100–1000 мс."
+        }
       }
     },
     {
@@ -3137,7 +3803,13 @@
           "apps/_sources/namels-mgu-apps-full/tools"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Light Show",
+          "description": "Внешние световые шоу для BMW G-серии: сканирование автомобиля, светодиоды фар и подсветка кузовного контроллера, библиотека эффектов, 3D-автомобиль и управление телефоном с помощью QR-кода. Парковался только в P."
+        }
+      }
     },
     {
       "id": "mgu-light-net",
@@ -3149,7 +3821,13 @@
       "mguHmi": [
         "ID7"
       ],
-      "requires": {}
+      "requires": {},
+      "texts": {
+        "ru": {
+          "title": "Light Show Phone Port",
+          "description": "Открывает TCP 18880 на wlan_bridge для удаленного телефона Light Show, только пока Light Show прослушивает."
+        }
+      }
     },
     {
       "id": "woodr_link",
@@ -3178,7 +3856,13 @@
           "apps/_sources/woody-apps/kit"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Link",
+          "description": "Помещает автомобиль в вашу собственную сеть Tailscale, блокируя его: экраны включены, нет выходного узла, нет маршрутов, нет SSH. Вы авторизуетесь на своем телефоне с помощью QR-кода; машина никогда не видит пароль. Нужен сервис Link."
+        }
+      }
     },
     {
       "id": "live_data",
@@ -3207,7 +3891,13 @@
           "apps/_sources/idrive7-apps/kit"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Live Data",
+          "description": "Текущие значения автомобиля и его блоков управления, доступные только для чтения, маршрутный компьютер со стоимостью топлива и собственные экраны датчиков, один из которых является виджетом на главном экране."
+        }
+      }
     },
     {
       "id": "aurelm_lucky_sevens",
@@ -3231,6 +3921,12 @@
         "shared": [
           "tools/fetch_release.py"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Lucky Sevens",
+          "description": "Пятибарабанный игровой автомат с игровыми кредитами, рисуемый графическим рендерером со скоростью 60 кадров в секунду: глянцевые символы, подпрыгивающие до остановки барабаны, десять линий выплат, WILD, бесплатные вращения, прогрессивный джекпот, статистика. Контроллер iDrive или сенсорный. Только припаркованный."
+        }
       }
     },
     {
@@ -3247,7 +3943,13 @@
       ],
       "uninstallable": true,
       "path": "apps/_sources/iabadia-idrive-games/apps/iabadia_m_arcade",
-      "build": "unit"
+      "build": "unit",
+      "texts": {
+        "ru": {
+          "title": "M Arcade",
+          "description": "Шесть игр в одной игровой аркаде, управляемой контроллером, с общими меню, прогрессом и именованными записями."
+        }
+      }
     },
     {
       "id": "m_copilot",
@@ -3290,7 +3992,13 @@
       },
       "mguNeeds": [
         "renderer"
-      ]
+      ],
+      "texts": {
+        "ru": {
+          "title": "M-Copilot",
+          "description": "Штурман с искусственным интеллектом, который отвечает собственными данными вашего автомобиля: показаниями в реальном времени, списком сервисных услуг, памятью неисправностей, моделью и двигателем автомобиля, а также вашими настройками и модификациями. Только для чтения."
+        }
+      }
     },
     {
       "id": "andrei_mdrive",
@@ -3320,7 +4028,13 @@
           "apps/_sources/idrive7-apps/kit/localization"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "M Drive",
+          "description": "Полоса оборотов Motorsport, элементы управления MHD, четыре датчика температуры и давление турбонаддува в барах."
+        }
+      }
     },
     {
       "id": "aurelm_pinball",
@@ -3344,6 +4058,12 @@
         "shared": [
           "tools/fetch_release.py"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "M Pinball",
+          "description": "Стол для пинбола на трассе: колеса вместо бамперов, рампа ШИКАНА, ПИТ-ЛЕЙН, мишени M-POWER и SAFETY CAR MULTIBALL, вид в перспективе с реальной физикой мяча; нарисовано рендерером GPU со скоростью 60 кадров в секунду. Ласты на контроллере или палец на каждой половине стола. Только припаркованный."
+        }
       }
     },
     {
@@ -3383,7 +4103,13 @@
       },
       "version": "0.1.7",
       "title": "M Track Cluster",
-      "description": "An M Track style cover on the instrument cluster in Sport+: bar tachs to 7,000 rpm, gear and mph, side panels, shift-light slats. Off until you turn it on"
+      "description": "An M Track style cover on the instrument cluster in Sport+: bar tachs to 7,000 rpm, gear and mph, side panels, shift-light slats. Off until you turn it on",
+      "texts": {
+        "ru": {
+          "title": "M Track Cluster",
+          "description": "Крышка в стиле M Track на комбинации приборов в режиме Sport+: полоска тахометра до 7000 об/мин, передача и миль в час, боковые панели, планки фонарей переключения передач. Выключено, пока вы его не включите"
+        }
+      }
     },
     {
       "id": "car_vitals",
@@ -3412,7 +4138,13 @@
           "apps/_sources/idrive7-apps/kit"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "M Vitals",
+          "description": "Датчики двигателя, температуры, впуска/топлива/зажигания, шин и шасси"
+        }
+      }
     },
     {
       "id": "waze-on-cluster",
@@ -3428,7 +4160,13 @@
         "mgu-deploy": "0.7.17",
         "cluster-render": "0.5.3"
       },
-      "uninstallable": true
+      "uninstallable": true,
+      "texts": {
+        "ru": {
+          "title": "Maps on cluster",
+          "description": "Запускает карту кластера в фоновом режиме. Он устанавливается вместе с приложением «Карты в кластере», которое вы используете для управления им."
+        }
+      }
     },
     {
       "id": "mazzahaker_xdrive_remover",
@@ -3447,7 +4185,13 @@
       },
       "mguNeeds": [
         "renderer"
-      ]
+      ],
+      "texts": {
+        "ru": {
+          "title": "mazzahaker_xdrive_remover",
+          "description": "Диагностика раздаточной коробки для BMW iDrive 7 и 8 с экспериментальной командой выключения переднего привода (до цикла зажигания)."
+        }
+      }
     },
     {
       "id": "media",
@@ -3473,6 +4217,12 @@
         "shared": [
           "upstream/studio-media/kit"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Media Client",
+          "description": "Видео и музыка с сервера Jellyfin; Видео кластера и HUD ограничено использованием на стоянке."
+        }
       }
     },
     {
@@ -3502,6 +4252,12 @@
         "shared": [
           "tools/fetch_release.py"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Media Probe",
+          "description": "Что автомобиль предлагает музыкальному проигрывателю (первый этап клиента Music Assistant): кнопки на рулевом колесе, источник, который HMI воспринимает как воспроизводимый, мост CarLife к медиафайлам BMW, переадресация кнопок и источник BMW MediaPlayer для приложений с файлами, растущим файлом, каналом и потоками http://. Каждый тест показывает, что ответил автомобиль; Отчет копирует журнал на USB-накопитель. Требуется услуга Media Probe."
+        }
       }
     },
     {
@@ -3523,7 +4279,13 @@
       "requires": {
         "mgu-deploy": "0.7.0"
       },
-      "uninstallable": true
+      "uninstallable": true,
+      "texts": {
+        "ru": {
+          "title": "Media Probe service",
+          "description": "Для приложения Media Probe: что предлагает автомобиль: музыкальный плеер (первый этап клиента Music Assistant). Отслеживает кнопки на рулевом колесе, источник, который HMI воспринимает как воспроизводимый, мост CarLife к медиафайлам BMW и BMW MediaPlayer, а также выполняет тесты, приложение запускается: источник 287 со звуковым сигналом, записанные метаданные CarLife, переадресация кнопок, источник 1046 с файлами MP3/M4A/AAC, растущий файл, канал и потоки http:// на 127.0.0.1. Все изменения, вносимые тестом, отменяются после его завершения. Нет Интернета. Журналы в /var/opt/aurelm-mediaprobe/state/probe.log; Отчет копирует его на USB-накопитель."
+        }
+      }
     },
     {
       "id": "mgu_audio_diagnostics",
@@ -3552,6 +4314,12 @@
           "apps/_sources/namels-mgu-apps-full/kit",
           "apps/_sources/namels-mgu-apps-full/tools"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "MGU Audio Diagnostics",
+          "description": "Диагностика SmartX, ALSA и DSP только для чтения; нет воспроизведения музыки."
+        }
       }
     },
     {
@@ -3582,7 +4350,13 @@
           "apps/_sources/namels-mgu-apps-full/tools"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "MGU GameStation",
+          "description": "Офлайн-ретро-игры с iDrive или контроллерами телефона, двумя игроками и внутриигровыми сохранениями. Только припаркованный."
+        }
+      }
     },
     {
       "id": "ab_storage",
@@ -3617,7 +4391,13 @@
       "requires": {
         "mgu-render": "0.6.24"
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "MGU Storage Monitor",
+          "description": "Монитор пространства файловой системы MGU только для чтения"
+        }
+      }
     },
     {
       "id": "mgu_unified",
@@ -3649,7 +4429,13 @@
           "apps/_sources/darkmuse-idrive7-apps-ru/tools/protected-apps/kit"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "MGU Tools",
+          "description": "Единая оболочка MGU — этап интеграции"
+        }
+      }
     },
     {
       "id": "mgu_video_hub",
@@ -3680,7 +4466,13 @@
           "apps/_sources/namels-mgu-apps-full/tools"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "MGU Video Hub",
+          "description": "Воспроизводите местные видео и открывайте ссылки на YouTube, пока припаркованы. Могут потребоваться дополнительные инструменты воспроизведения."
+        }
+      }
     },
     {
       "id": "aref_misfire",
@@ -3713,7 +4505,13 @@
       },
       "version": "0.1.1",
       "title": "Misfire Watch",
-      "description": "Replaced by Car Watch (install it, then remove this app). Logs every misfire the engine counts, per cylinder, across every drive. It reads the engine unit's own misfire counters every few seconds while the engine runs and records each new misfire with the conditions at that moment: rpm, speed, gear, torque, coolant and drive mode. Shows this drive per cylinder, all-time totals, the DME's 10-drive average, a misfire log and a list of drives, and exports CSV. Finds a weak coil or worn plug early. Read-only. Starts with the car."
+      "description": "Replaced by Car Watch (install it, then remove this app). Logs every misfire the engine counts, per cylinder, across every drive. It reads the engine unit's own misfire counters every few seconds while the engine runs and records each new misfire with the conditions at that moment: rpm, speed, gear, torque, coolant and drive mode. Shows this drive per cylinder, all-time totals, the DME's 10-drive average, a misfire log and a list of drives, and exports CSV. Finds a weak coil or worn plug early. Read-only. Starts with the car.",
+      "texts": {
+        "ru": {
+          "title": "Misfire Watch",
+          "description": "Заменено на Car Watch (установите его, затем удалите это приложение). Регистрирует все пропуски зажигания, которые считает двигатель, на цилиндр, при каждой поездке. Он считывает собственные счетчики пропусков зажигания блока двигателя каждые несколько секунд во время работы двигателя и записывает каждый новый пропуск зажигания с учетом условий на данный момент: оборотов в минуту, скорости, передачи, крутящего момента, охлаждающей жидкости и режима привода. Показывает этот привод на цилиндр, общие показатели за все время, среднее значение DME за 10 приводов, журнал пропусков зажигания и список приводов, а также экспортирует CSV. Рано обнаруживает слабую катушку или изношенную вилку. Только для чтения. Начинается с автомобиля."
+        }
+      }
     },
     {
       "id": "benspa_vitals",
@@ -3742,7 +4540,13 @@
           "apps/_sources/idrive7-apps/kit/localization"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Mon Vitals",
+          "description": "Персональная панель управления только для чтения для iDrive 7"
+        }
+      }
     },
     {
       "id": "vizualyse-moonlight",
@@ -3760,7 +4564,13 @@
         "mgu-python": "1.0.0",
         "mgu-render": "0.6.11"
       },
-      "uninstallable": true
+      "uninstallable": true,
+      "texts": {
+        "ru": {
+          "title": "Moonlight",
+          "description": "ЭКСПЕРИМЕНТАЛЬНЫЙ. Потоковая передача игр с ПК с установленным Sunshine (GameStream) на центральный экран (или кластер или HUD) во время парковки, декодирование на графическом процессоре автомобиля, со звуком через динамики и игровые контроллеры (проводной USB-панель в стиле Xbox 360 или телефон в качестве панели; без Bluetooth-панелей). Подключите компьютер и выберите игру на странице телефона: отсканируйте QR-код на странице iDrive Moonlight."
+        }
+      }
     },
     {
       "id": "vizualyse_moonlight",
@@ -3776,7 +4586,13 @@
       ],
       "uninstallable": true,
       "path": "apps/_published/vizualyse_moonlight",
-      "build": "unit"
+      "build": "unit",
+      "texts": {
+        "ru": {
+          "title": "Moonlight",
+          "description": "Moonlight: показывает телефонную ссылку и QR-код для службы потоковой передачи игр Moonlight, ее статус, а также останавливает, завершает или возобновляет потоковую передачу игры с ПК, на котором работает Sunshine."
+        }
+      }
     },
     {
       "id": "km_motordaten",
@@ -3805,7 +4621,13 @@
           "apps/_sources/idrive7-apps/kit/localization"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Motordaten",
+          "description": "Текущие данные двигателя из DME, например из приложения M2: температура, давление, скорость, мощность, детонация; Чтение/удаление максимальных значений, журналов, памяти ошибок; MHD Max Cooling (определяется автоматически)."
+        }
+      }
     },
     {
       "id": "aurelm_music",
@@ -3834,6 +4656,12 @@
         "shared": [
           "tools/fetch_release.py"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Music Assistant",
+          "description": "Ваш сервер Music Assistant в машине: рекомендации на главной странице с обложками, библиотека (плейлисты, альбомы, исполнители, радио, треки), поиск, а также то, что играет с обложкой, ее прогресс и что будет дальше. Музыка поступает через Sendspin и воспроизводится через динамики автомобиля; пропуская руль, переходит на следующую или предыдущую дорожку; трек отображается на комбинации приборов. Авторизуйтесь один раз с телефона (QR-код). Требуется услуга Music Assistant."
+        }
       }
     },
     {
@@ -3856,7 +4684,13 @@
         "mgu-deploy": "0.7.0",
         "mgu-uplink": "0.7.0"
       },
-      "uninstallable": true
+      "uninstallable": true,
+      "texts": {
+        "ru": {
+          "title": "Music Assistant service",
+          "description": "Для приложения Music Assistant: автомобиль в качестве плеера Music Assistant. Авторизуется один раз с телефона (страница автомобильного Wi-Fi, открывающаяся по QR-коду приложения) и сохраняет только долгосрочный токен. Просматривает библиотеку и рекомендации через API сервера и получает музыку через Sendspin (собственный протокол Music Assistant, через его аутентифицированный /sendspin): Opus, декодированный ma-player (libopus) во вход CarLife SmartXbar. 30 секунд музыки буферизуются (разрыв в мобильной сети не слышен). Его Интернет идет через mgu-uplink, только как uid 13106; игрок бежит как никто."
+        }
+      }
     },
     {
       "id": "aurelm_myairplay",
@@ -3885,6 +4719,12 @@
         "shared": [
           "tools/fetch_release.py"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "myAirPlay",
+          "description": "Головное устройство в качестве приемника AirPlay для iPhone: зеркальное отображение экрана на центральном экране со звуком на динамиках автомобиля (также при подключенном беспроводном CarPlay) и видео, отправленное с помощью кнопки AirPlay (YouTube), воспроизводимое самим головным устройством с их элементами управления на iDrive. На фото видно, что он припаркован. Требуется сервис myAirPlay."
+        }
       }
     },
     {
@@ -3907,7 +4747,13 @@
         "mgu-deploy": "0.7.0",
         "mgu-uplink": "0.7.0"
       },
-      "uninstallable": true
+      "uninstallable": true,
+      "texts": {
+        "ru": {
+          "title": "myAirPlay service",
+          "description": "Для приложения myAirPlay: приемник AirPlay «BMW iDrive» (протокол UxPlay на головном устройстве). Зеркальное отображение экрана iPhone декодируется на графическом процессоре в файл кадра mgu-render, а его звук — на вход CarLife SmartXbar; видео, отправленное с помощью кнопки AirPlay (YouTube), воспроизводимое собственным проигрывателем из Интернета (mgu-uplink, через прокси-сервер с идентификатором uid 13102). Открывает брандмауэр для своих портов только во время работы приемника."
+        }
+      }
     },
     {
       "id": "front_camera_cluster",
@@ -3944,7 +4790,13 @@
           "apps/_sources/collection-alexp50-bmw-apps-4fb5a5dba1ec/LICENSE"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Night Vision Cluster",
+          "description": "Полноэкранное управление системой ночного видения BMW и проецированием парковочной камеры на комбинации приборов."
+        }
+      }
     },
     {
       "id": "front-camera-cluster-helper",
@@ -3960,7 +4812,13 @@
         "mgu-deploy": "0.7.11",
         "cluster-render": "0.3.10"
       },
-      "uninstallable": true
+      "uninstallable": true,
+      "texts": {
+        "ru": {
+          "title": "Night Vision cluster helper",
+          "description": "Зеркально отображает защищенную систему ночного видения BMW или поверхность парковочной камеры на комбинации приборов."
+        }
+      }
     },
     {
       "id": "noahg_obdbridge",
@@ -3987,7 +4845,13 @@
       },
       "title": "OBD Bridge",
       "description": "BM3 diagnostic protocol bridge over the car hotspot.",
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "texts": {
+        "ru": {
+          "title": "OBD Bridge",
+          "description": "Мост протокола диагностики BM3 через точку доступа автомобиля."
+        }
+      }
     },
     {
       "id": "mgu-obd-adapter",
@@ -4001,7 +4865,13 @@
       "version": "1.0.0",
       "mguHmi": [
         "ID7"
-      ]
+      ],
+      "texts": {
+        "ru": {
+          "title": "OBD Bridge service",
+          "description": "Мост протокола диагностики BM3 в существующей точке доступа автомобиля."
+        }
+      }
     },
     {
       "id": "osa",
@@ -4039,7 +4909,13 @@
         ],
         "output": "apps/_sources/collection-dzooky-bmrmodz-f141b7fb7476/dist/{id}@{version}.tgz"
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Oil Service Assistant",
+          "description": "Мониторинг температуры двигателя, охлаждающей жидкости и трансмиссионного масла с оперативными оценками прогрева и локально сохраняемой историей обслуживания."
+        }
+      }
     },
     {
       "path": "apps/_ports/maxxxfoka-idrive8/apps/parked_games",
@@ -4074,7 +4950,13 @@
       },
       "mguNeeds": [
         "renderer"
-      ]
+      ],
+      "texts": {
+        "ru": {
+          "title": "Parked Games",
+          "description": "Небольшие игры, когда машина припаркована, в которые можно играть с помощью ручки iDrive (и сенсорного экрана)"
+        }
+      }
     },
     {
       "id": "parking_clearance",
@@ -4110,7 +4992,13 @@
           "apps/_sources/collection-alexp50-bmw-apps-4fb5a5dba1ec/LICENSE"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Parking & Clearance",
+          "description": "Доступные только для чтения расстояния PDC, траектория поворота и положение подвески для тесной парковки"
+        }
+      }
     },
     {
       "id": "mgu_phone_terminal",
@@ -4138,7 +5026,13 @@
           "apps/_sources/namels-mgu-apps-full/tools"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Phone Terminal",
+          "description": "Временный терминал «телефон-браузер» с QR-сопряжением, выводом команд и загрузкой файлов."
+        }
+      }
     },
     {
       "id": "mgu-phone-bridge",
@@ -4150,7 +5044,13 @@
       "mguHmi": [
         "ID7"
       ],
-      "requires": {}
+      "requires": {},
+      "texts": {
+        "ru": {
+          "title": "Phone Terminal Bridge",
+          "description": "Аутентифицированный мобильный корневой терминал для MGU"
+        }
+      }
     },
     {
       "id": "aurelm_pit_wall",
@@ -4174,6 +5074,12 @@
         "shared": [
           "tools/fetch_release.py"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Pit Wall",
+          "description": "Сломайте рекламные панели с пит-уолла: сцена ночной гонки, нарисованная графическим рендерером со скоростью 60 кадров в секунду, мяч на переднем крыле М, стартовые огни, комбо и бонусы. Контроллер iDrive или сенсорный. Только припаркованный."
+        }
       }
     },
     {
@@ -4205,6 +5111,12 @@
         "shared": [
           "tools/fetch_release.py"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "PllanaCast for BMW",
+          "description": "Зеркальное отображение экрана iPhone и воспроизведение видео с YouTube/AirPlay на дисплее iDrive со звуком через аудиосистему BMW."
+        }
       }
     },
     {
@@ -4226,7 +5138,13 @@
       "uninstallable": true,
       "mguHmi": [
         "ID7"
-      ]
+      ],
+      "texts": {
+        "ru": {
+          "title": "PllanaCast for BMW Empfänger",
+          "description": "Приёмник UxPlay для PllanaCast for BMW: видео и вывод звука через аудиосистему автомобиля."
+        }
+      }
     },
     {
       "id": "pps_gauges",
@@ -4255,7 +5173,13 @@
           "apps/_sources/proven-apps/kit"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Proven Gauges",
+          "description": "Бета-версия, ещё не проверенная на автомобиле. Наборы приборов Proven Performance Solutions: Street, Track, Boost, Thermal и Tyres. Используйте показания как справочные и сверяйте с проверенными приборами."
+        }
+      }
     },
     {
       "id": "pps_warmup",
@@ -4283,7 +5207,13 @@
           "apps/_sources/proven-apps/kit"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Proven Warm-Up",
+          "description": "Бета-версия, ещё не проверенная на автомобиле. Показывает прогрев моторного и трансмиссионного масла, а также охлаждающей жидкости по заданным температурам. Это справочная информация, она не заменяет предупреждения автомобиля."
+        }
+      }
     },
     {
       "id": "rear_comfort",
@@ -4308,6 +5238,12 @@
         "shared": [
           "tools/prebuilt.js"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Rear Comfort",
+          "description": "Управление задним климатом, комфортными сиденьями, массажем, шторками и мультимедиа в BMW G12 Executive Lounge."
+        }
       }
     },
     {
@@ -4336,7 +5272,13 @@
           "apps/_sources/idrive7-apps/kit"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Redline",
+          "description": "Полноэкранный тахометр с индикаторами переключения, передачей, оценкой переключений и защитой от высоких оборотов на холодном двигателе; поддерживается HUD."
+        }
+      }
     },
     {
       "id": "ride_height",
@@ -4372,7 +5314,13 @@
           "apps/_sources/collection-alexp50-bmw-apps-4fb5a5dba1ec/LICENSE"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Ride Height Studio",
+          "description": "Полноэкранное управление профилями VDP и непосредственной подачей или сбросом воздуха в передней и задней пневмоподвеске."
+        }
+      }
     },
     {
       "id": "aurelm_ridge_duel",
@@ -4396,6 +5344,12 @@
         "shared": [
           "tools/fetch_release.py"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Ridge Duel",
+          "description": "Пошаговая артиллерийская дуэль автомобилей на холмах: наводите орудие контроллером iDrive и выбирайте мощность выстрела. Есть разные снаряды и два типа машин. Игра использует GPU renderer; играть только на стоянке."
+        }
       }
     },
     {
@@ -4423,6 +5377,12 @@
           "apps/_sources/cruzen991-cluster/kit",
           "apps/_sources/idrive7-apps/kit/localization"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Road Hopper",
+          "description": "Играйте контроллером iDrive: перепрыгивайте через дорогу и реку, чтобы добраться до пяти домов. По умолчанию игра доступна только на стоянке."
+        }
       }
     },
     {
@@ -4459,7 +5419,13 @@
           "apps/_sources/collection-alexp50-bmw-apps-4fb5a5dba1ec/LICENSE"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Road Trip Computer",
+          "description": "Полноэкранная история поездок: расход и цена топлива, стоимость пути, запас хода, наружная температура и высота по GPS."
+        }
+      }
     },
     {
       "id": "woodr_screenlab",
@@ -4487,7 +5453,13 @@
           "apps/_sources/woody-apps/kit"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Screen Lab",
+          "description": "Шаблоны калибровки проекционного дисплея, приборной панели и центрального экрана: сетки, линейки и перемещаемая рамка для проверки видимой области."
+        }
+      }
     },
     {
       "id": "iteriodev_seats",
@@ -4518,7 +5490,13 @@
         "renderer"
       ],
       "path": "apps/_release/iteriodev_seats",
-      "manifest": "app.json"
+      "manifest": "app.json",
+      "texts": {
+        "ru": {
+          "title": "Seats",
+          "description": "Управление передними сиденьями BMW: положение, три сохранённых настройки для каждого кресла, функция Gentleman и удобная посадка. Движение сидений и настройки имеют ограничения по скорости автомобиля."
+        }
+      }
     },
     {
       "id": "service",
@@ -4546,7 +5524,13 @@
           "apps/_sources/idrive7-apps/kit"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Service",
+          "description": "Данные об обслуживании из приборной панели: масло, тормоза, тормозная жидкость и техосмотр, включая срок и пробег. Некоторые пункты обслуживания можно сбросить."
+        }
+      }
     },
     {
       "id": "adam_shiftlights",
@@ -4590,7 +5574,13 @@
       "description": "RPM shift lights on the instrument cluster and HUD, with per-drive-mode thresholds and a cold-engine limit",
       "mguNeeds": [
         "renderer"
-      ]
+      ],
+      "texts": {
+        "ru": {
+          "title": "Shift Lights",
+          "description": "Индикаторы переключения передач на приборной панели и HUD: пороги настраиваются для режимов движения, предусмотрено ограничение для холодного двигателя."
+        }
+      }
     },
     {
       "id": "amn_sideview",
@@ -4617,7 +5607,13 @@
           "apps/_sources/m850i-amn-idrive7-apps/kit"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Side View",
+          "description": "Показывает боковую камеру на приборной панели при включении поворотника. Для работы нужны камеры Surround View и инструменты Cluster renderer и Side View camera. Не закрывает скорость, передачу и контрольные лампы; интернет не требуется."
+        }
+      }
     },
     {
       "id": "amn-sideview-cam",
@@ -4633,7 +5629,13 @@
         "mgu-deploy": "0.7.0",
         "cluster-render": "0.5.3"
       },
-      "uninstallable": true
+      "uninstallable": true,
+      "texts": {
+        "ru": {
+          "title": "Side View camera",
+          "description": "Передаёт изображение левой или правой камеры в центр приборной панели по запросу приложения Side View. Видео декодируется GPU и выводится через Cluster renderer."
+        }
+      }
     },
     {
       "id": "sideways",
@@ -4664,6 +5666,12 @@
         "shared": [
           "tools/fetch_release.py"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Sideways",
+          "description": "Угол заноса в реальном времени, серии очков до x6, повторы со свободной камерой, видео заездов на телефон и общая таблица результатов."
+        }
       }
     },
     {
@@ -4689,6 +5697,12 @@
           "apps/_sources/sergey-olefir-f30-cluster/kit",
           "apps/_sources/sergey-olefir-f30-cluster/shared"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Signal Probe",
+          "description": "Только чтение и журналирование: подписывается на сигналы автомобиля и записывает полученные числа, названия перечислений и длину текстов. Приборную панель не изменяет."
+        }
       }
     },
     {
@@ -4713,6 +5727,12 @@
         "shared": [
           "tools/fetch_release.py"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Snake",
+          "description": "Игра «Змейка» на центральном дисплее с GPU renderer. Управление контроллером iDrive или касаниями. Играть только на стоянке."
+        }
       }
     },
     {
@@ -4737,6 +5757,12 @@
         "shared": [
           "tools/fetch_release.py"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Solitaire",
+          "description": "Пасьянс «Косынка» с анимацией карт, подсказкой, отменой хода, добором одной или трёх карт, статистикой и автоматическим завершением. Играть только на стоянке."
+        }
       }
     },
     {
@@ -4780,7 +5806,13 @@
       },
       "mguNeeds": [
         "renderer"
-      ]
+      ],
+      "texts": {
+        "ru": {
+          "title": "Spotify",
+          "description": "Плеер Spotify Connect и просмотр музыкальной библиотеки на BMW iDrive 7."
+        }
+      }
     },
     {
       "id": "spritmonitor",
@@ -4818,7 +5850,13 @@
         ],
         "output": "apps/_sources/collection-dzooky-bmrmodz-f141b7fb7476/dist/{id}@{version}.tgz"
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Spritmonitor",
+          "description": "Приложение стороннего разработчика для Spritmonitor.de: запись заправок топливом и AdBlue через BMW iDrive 7."
+        }
+      }
     },
     {
       "id": "start_stop_insight",
@@ -4854,7 +5892,13 @@
           "apps/_sources/collection-alexp50-bmw-apps-4fb5a5dba1ec/LICENSE"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Start/Stop Insight",
+          "description": "Текущие и последние десять зафиксированных причин блокировки Start/Stop, а также данные об активных электрических потребителях."
+        }
+      }
     },
     {
       "id": "aurelm_street_siege",
@@ -4878,6 +5922,12 @@
         "shared": [
           "tools/fetch_release.py"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Street Siege",
+          "description": "Аркадная игра: защищайте гараж от атакующих машин в нескольких районах города. Есть бонусы и лабиринтные улицы; изображение выводится через GPU renderer. Играть только на стоянке."
+        }
       }
     },
     {
@@ -4922,7 +5972,13 @@
       },
       "mguNeeds": [
         "renderer"
-      ]
+      ],
+      "texts": {
+        "ru": {
+          "title": "System Monitor",
+          "description": "Показывает использование памяти и процессора головного устройства: свободную RAM, историю нагрузки и список приложений с потреблением памяти. Только чтение."
+        }
+      }
     },
     {
       "id": "iteriodev-tailscale",
@@ -4997,7 +6053,13 @@
       "uids": [
         3910
       ],
-      "path": "upstream/iterio-car-apps/tools/iteriodev-tailscale"
+      "path": "upstream/iterio-car-apps/tools/iteriodev-tailscale",
+      "texts": {
+        "ru": {
+          "title": "Tailscale",
+          "description": "Удалённый доступ к головному устройству через вашу сеть Tailscale; использует пользовательский сетевой режим и интернет-подключение автомобиля."
+        }
+      }
     },
     {
       "id": "iteriodev_tailscale",
@@ -5029,7 +6091,13 @@
       ],
       "description": "Log the head unit in to your tailnet without a computer: shows Tailscale's state, the login link as a QR code to scan with your phone, the head unit's tailnet name and address, Rename (default mgu), Disconnect / Connect (switched off, still logged in) and Log out. Works with the iDrive controller too. Needs the Tailscale tool from the same source.",
       "path": "apps/_release/iteriodev_tailscale",
-      "manifest": "app.json"
+      "manifest": "app.json",
+      "texts": {
+        "ru": {
+          "title": "Tailscale",
+          "description": "Подключение головного устройства к вашей сети Tailscale без компьютера: QR-код для входа, имя и адрес устройства, подключение, отключение, переименование и выход из сети."
+        }
+      }
     },
     {
       "id": "telemetry_studio",
@@ -5065,7 +6133,13 @@
           "apps/_sources/collection-alexp50-bmw-apps-4fb5a5dba1ec/LICENSE"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Telemetry Studio",
+          "description": "Полноэкранные данные в реальном времени по силовой установке, температурам, шасси, шинам, климату и электрическим датчикам."
+        }
+      }
     },
     {
       "id": "xdrive_offroad_pro",
@@ -5096,6 +6170,12 @@
         "shared": [
           "tools/fetch_release.py"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Terrain Monitor",
+          "description": "Панель для поездок по бездорожью: данные автомобиля и параметры движения для водителя. Используйте только с учётом дорожных условий."
+        }
       }
     },
     {
@@ -5117,7 +6197,13 @@
       "uninstallable": true,
       "mguHmi": [
         "ID7"
-      ]
+      ],
+      "texts": {
+        "ru": {
+          "title": "Terrain Monitor: камеры",
+          "description": "Запускает и останавливает приёмник камер Terrain Monitor по запросу страницы «Камеры». Только чтение видеопотока."
+        }
+      }
     },
     {
       "id": "xop-camrx",
@@ -5137,7 +6223,13 @@
       "uninstallable": true,
       "mguHmi": [
         "ID7"
-      ]
+      ],
+      "texts": {
+        "ru": {
+          "title": "Terrain Monitor: приёмник камер",
+          "description": "Приёмник видеопотоков передней и боковых камер для Terrain Monitor; передаёт изображение в renderer."
+        }
+      }
     },
     {
       "id": "aref_tires",
@@ -5170,7 +6262,13 @@
       },
       "version": "0.2.1",
       "title": "Tire Setup",
-      "description": "The tire pressure monitor as your BMW sees it, in plain English: why auto detect fails, the car's tire list, what's fitted, the last reset, pressures and targets. Sends the iDrive tire menu's own actions (tire list, pick a tire, auto detect, reset, season) with DSC guarded: every write leaves DSC alone, only parked, and DSC is checked before and after."
+      "description": "The tire pressure monitor as your BMW sees it, in plain English: why auto detect fails, the car's tire list, what's fitted, the last reset, pressures and targets. Sends the iDrive tire menu's own actions (tire list, pick a tire, auto detect, reset, season) with DSC guarded: every write leaves DSC alone, only parked, and DSC is checked before and after.",
+      "texts": {
+        "ru": {
+          "title": "Tire Setup",
+          "description": "Данные системы контроля давления в шинах: распознавание, список и установленные шины, последний сброс, давление и целевые значения. Изменения выполняются только на стоянке с контролем DSC."
+        }
+      }
     },
     {
       "id": "gs_ambient",
@@ -5196,7 +6294,13 @@
           "apps/_sources/idrive7-apps/kit/localization"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "TJM Ambient Colour Wheel",
+          "description": "Настройка цветов контурной подсветки для верхней и нижней зон: яркость, градиент, плавная смена, дыхание и группы избранного. По умолчанию используется симуляция; запись в BDC доступна через проверенный временный режим."
+        }
+      }
     },
     {
       "id": "zekai_cluster_themes",
@@ -5224,7 +6328,13 @@
           "apps/_sources/idrive7-apps/kit/localization"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "TJM Instrument Themes",
+          "description": "Темы приборной панели BMW iDrive 7 с автоматическим запуском. Выберите тему в приложении; вариант BMW Original отключает наложение."
+        }
+      }
     },
     {
       "id": "cluster_nav_card",
@@ -5252,7 +6362,13 @@
           "apps/_sources/idrive7-apps/kit/localization"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "TJM Nav Card",
+          "description": "Карточка следующего поворота поверх карты в приборной панели: стрелка, расстояние, дорога и полосы. Использует навигацию BMW, CarPlay или Android Auto; также есть демонстрационный режим. Требуются инструменты Waze on cluster и Cluster renderer."
+        }
+      }
     },
     {
       "id": "manuk_retro_cluster",
@@ -5280,7 +6396,13 @@
           "apps/_sources/idrive7-apps/kit/localization"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "TJM Retro Cluster",
+          "description": "Самостоятельная тема Retro для приборной панели с настройками iDrive, русским и английским интерфейсом и раздельными единицами измерения."
+        }
+      }
     },
     {
       "id": "xtraboost_guard",
@@ -5306,7 +6428,13 @@
           "apps/_sources/idrive7-apps/kit/localization"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "TJM XtraBoost Guard",
+          "description": "Диностенд по данным автомобиля до 420 л.с. с графиками мощности и момента по RPM, обнаружением снижения угла зажигания DME и фиксацией пиков на 60 секунд. Режим защиты B48 для BMW G30 530e."
+        }
+      }
     },
     {
       "id": "aurelm_track_defender",
@@ -5330,6 +6458,12 @@
         "shared": [
           "tools/fetch_release.py"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Track Defender",
+          "description": "Аркадный шутер на центральном экране: отбивайтесь от волн дронов на гоночной трассе. GPU renderer, управление iDrive или касаниями. Играть только на стоянке."
+        }
       }
     },
     {
@@ -5365,7 +6499,13 @@
       },
       "mguNeeds": [
         "renderer"
-      ]
+      ],
+      "texts": {
+        "ru": {
+          "title": "Track Mode",
+          "description": "Круговой таймер с секторами, лучшим кругом и текущим отставанием или опережением."
+        }
+      }
     },
     {
       "id": "zf8hp",
@@ -5394,7 +6534,13 @@
           "apps/_sources/idrive7-apps/kit"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Transmission Config",
+          "description": "Экспериментальный монитор трансмиссии ZF 8HP: данные в реальном времени, адаптации заполнения сцеплений, карты переключений и история температуры."
+        }
+      }
     },
     {
       "id": "true_time",
@@ -5422,7 +6568,13 @@
         ],
         "output": "apps/_sources/giuseppe-mgu-apps/vendor/idrive7-apps/dist/{id}@{version}.tgz"
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "True Time",
+          "description": "Время разгона и торможения с поправкой на уклон дороги по датчику ускорения DSC."
+        }
+      }
     },
     {
       "id": "iteriodev-turnview",
@@ -5640,7 +6792,13 @@
       "restart": [
         "iteriodev-turnview.service"
       ],
-      "path": "upstream/iterio-car-apps/tools/iteriodev-turnview"
+      "path": "upstream/iterio-car-apps/tools/iteriodev-turnview",
+      "texts": {
+        "ru": {
+          "title": "Turn View",
+          "description": "Выводит изображение передней камеры и карточку поворота на приборную панель или центральный экран. Маршрут может поступать из BMW Navigation, CarPlay или Android Auto. Настройка выполняется в приложении; кодирование автомобиля не требуется."
+        }
+      }
     },
     {
       "id": "iteriodev_turnview",
@@ -5672,7 +6830,13 @@
       ],
       "description": "The front camera in the instrument cluster with a turn card and, near each turn, a blue turn sign (three chevrons pointing the way), from BMW Maps, Apple CarPlay or Android Auto; the camera shows with or without a route. Or on the head unit instead: the Camera button opens the camera's whole picture with the same card and sign, at any speed (Picture on: Head unit), for kerbs and tight gaps. iDrive 8: pick \"Turn View AR\" in the cluster's widget menu (from the car's next start after installing). iDrive 7: off at every start of the car; switch it on in this app and set Instrument cluster > Centra",
       "path": "apps/_release/iteriodev_turnview",
-      "manifest": "app.json"
+      "manifest": "app.json",
+      "texts": {
+        "ru": {
+          "title": "Turn View",
+          "description": "Передняя камера на приборной панели с карточкой следующего поворота из BMW Maps, Apple CarPlay или Android Auto. Можно вывести камеру и на центральный экран для парковки в узких местах."
+        }
+      }
     },
     {
       "id": "ethanol_mix",
@@ -5694,6 +6858,12 @@
           "apps/_sources/turnkey-ethanol-blend/LICENSE",
           "apps/_sources/turnkey-ethanol-blend/LICENSE.idrive7-apps"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "TurnKey E Blend",
+          "description": "Интерфейс оригинальной версии 0.1.5: данные по содержанию этанола и топливу в реальном времени, расчёт смеси до полного бака. Проверено только на исходной калибровке X3M 2023 года."
+        }
       }
     },
     {
@@ -5723,6 +6893,12 @@
         "shared": [
           "tools/fetch_release.py"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "TVH Player",
+          "description": "Телеканалы Tvheadend на центральном экране. Вход выполняется телефоном по QR-коду; переключайте канал кнопками руля или списком поверх видео. Картинка показывается на стоянке, звук выводится через динамики автомобиля."
+        }
       }
     },
     {
@@ -5745,7 +6921,13 @@
         "mgu-deploy": "0.7.0",
         "mgu-uplink": "0.7.0"
       },
-      "uninstallable": true
+      "uninstallable": true,
+      "texts": {
+        "ru": {
+          "title": "TVH Player service",
+          "description": "Служба TVH Player для просмотра каналов Tvheadend на головном устройстве. Поток декодируется GPU и выводится на экран и аудиосистему автомобиля; настройка сервера и вход выполняются с телефона."
+        }
+      }
     },
     {
       "id": "twin_dial",
@@ -5772,6 +6954,12 @@
           "apps/_sources/sergey-olefir-f30-cluster/kit",
           "apps/_sources/sergey-olefir-f30-cluster/shared"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Twin Dial",
+          "description": "Два круглых прибора на панели G20: тахометр слева, спидометр справа, собственные центральные экраны и сообщения Check Control."
+        }
       }
     },
     {
@@ -5808,7 +6996,13 @@
           "apps/_sources/collection-alexp50-bmw-apps-4fb5a5dba1ec/LICENSE"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Vehicle Health Center",
+          "description": "Обзор состояния автомобиля только для чтения: шины, жидкости, температуры, обслуживание, Check Control, DPF и текущие неисправности."
+        }
+      }
     },
     {
       "id": "vehicle_network",
@@ -5845,7 +7039,13 @@
           "apps/_sources/collection-alexp50-bmw-apps-4fb5a5dba1ec/LICENSE"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Vehicle Network",
+          "description": "Карта интерфейсов MGU, обнаруженных сетевых устройств автомобиля и параметров IPv4 ноутбука в реальном времени."
+        }
+      }
     },
     {
       "id": "vehicle-network-observer",
@@ -5861,7 +7061,13 @@
         "mgu-deploy": "0.7.11",
         "mgu-python": "1.0.2"
       },
-      "uninstallable": true
+      "uninstallable": true,
+      "texts": {
+        "ru": {
+          "title": "Vehicle network observer",
+          "description": "Создаёт пассивный перечень устройств сети, который использует приложение Vehicle Network."
+        }
+      }
     },
     {
       "id": "mgu-video-net",
@@ -5873,7 +7079,13 @@
       "mguHmi": [
         "ID7"
       ],
-      "requires": {}
+      "requires": {},
+      "texts": {
+        "ru": {
+          "title": "Video Hub Network Bridge",
+          "description": "Ограниченный доступ брандмауэра для передачи файлов с телефона в Video Hub через wlan_bridge."
+        }
+      }
     },
     {
       "id": "dyno",
@@ -5901,7 +7113,13 @@
           "apps/_sources/idrive7-apps/kit"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Virtual Dyno",
+          "description": "Графики мощности и крутящего момента по разгону с полной нагрузкой; результаты сохраняются для сравнения."
+        }
+      }
     },
     {
       "id": "vizualyse-bus",
@@ -5916,7 +7134,13 @@
       "requires": {
         "mgu-deploy": "0.7.0"
       },
-      "uninstallable": true
+      "uninstallable": true,
+      "texts": {
+        "ru": {
+          "title": "Vizualyse bus",
+          "description": "Экспериментальная общая шина для инструментов Vizualyse: временно приостанавливает приложения, которым нужно освободить ресурсы автомобиля. Использует Mosquitto MQTT через локальный Unix-сокет без сетевого порта."
+        }
+      }
     },
     {
       "id": "warmup",
@@ -5944,7 +7168,13 @@
           "apps/_sources/idrive7-apps/kit"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Warm-Up",
+          "description": "Расчёт времени прогрева масла и охлаждающей жидкости, безопасный предел оборотов, охлаждение турбины и счётчик холодных запусков."
+        }
+      }
     },
     {
       "id": "woodr_warmhud",
@@ -5973,7 +7203,13 @@
           "apps/_sources/woody-apps/kit"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "Warm-Up HUD",
+          "description": "Показывает прогрев масла, трансмиссии и шин на HUD, затем автоматически выключается. Также предупреждает о низком давлении в шинах."
+        }
+      }
     },
     {
       "id": "wzc_wazecards",
@@ -5998,6 +7234,12 @@
         "shared": [
           "tools/prebuilt.js"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Waze Cards",
+          "description": "Карточки поворота и времени прибытия Waze либо карта Waze на приборной панели во время навигации CarPlay."
+        }
       }
     },
     {
@@ -6015,7 +7257,13 @@
         "cluster-render": "0.3.10"
       },
       "optional": true,
-      "uninstallable": true
+      "uninstallable": true,
+      "texts": {
+        "ru": {
+          "title": "Waze Cards service",
+          "description": "Служба приложения Waze Cards: выводит карточки поворота или карту Waze на приборную панель."
+        }
+      }
     },
     {
       "id": "jap_waze_cluster",
@@ -6031,7 +7279,13 @@
       ],
       "uninstallable": true,
       "path": "apps/_sources/waze-hud/apps/jap_waze_cluster",
-      "build": "unit"
+      "build": "unit",
+      "texts": {
+        "ru": {
+          "title": "Waze HUD",
+          "description": "Выводит карту CarPlay Waze на приборную панель и подсказки поворотов на HUD BMW. Патч включается в интерфейсе автомобиля."
+        }
+      }
     },
     {
       "id": "jap-waze-on-cluster",
@@ -6047,7 +7301,13 @@
         "mgu-deploy": "0.7.11",
         "cluster-render": "0.3.7"
       },
-      "uninstallable": true
+      "uninstallable": true,
+      "texts": {
+        "ru": {
+          "title": "Waze HUD on cluster",
+          "description": "Показывает карту CarPlay или Android Auto на приборной панели и стрелки следующего поворота Waze на HUD BMW. Помощник применяет обратимые патчи только там, где они поддерживаются."
+        }
+      }
     },
     {
       "id": "robertn_waze_cluster",
@@ -6062,7 +7322,13 @@
       "requires": {
         "waze-on-cluster": "0.10.8"
       },
-      "manifest": "mgu-app.json"
+      "manifest": "mgu-app.json",
+      "texts": {
+        "ru": {
+          "title": "Waze on cluster",
+          "description": "Выводит карту Waze или другой совместимой навигации на приборную панель автомобиля."
+        }
+      }
     },
     {
       "id": "marku-kaluga-cameras",
@@ -6078,7 +7344,13 @@
         "cluster-render": "0.4.0"
       },
       "optional": true,
-      "uninstallable": true
+      "uninstallable": true,
+      "texts": {
+        "ru": {
+          "title": "Waze Strelka camera service",
+          "description": "Локальная база камер Kaluga OSM с проверкой GPS и дополнительными предупреждениями о камерах на подтверждённых дорогах."
+        }
+      }
     },
     {
       "id": "marku_kaluga_cameras",
@@ -6104,6 +7376,12 @@
         "shared": [
           "tools/prebuilt.js"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Waze Стрелка",
+          "description": "Waze on Cluster с настройками карты, HUD, CarPlay и Android Auto, а также дополнительным разделом камер."
+        }
       }
     },
     {
@@ -6130,6 +7408,12 @@
         "shared": [
           "tools/fetch_release.py"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Wheel Heating",
+          "description": "Включение и выключение обогрева рулевого колеса кнопкой избранного. Для автомобиля с рулём от BMW iDrive 8 LCI, установленным на машине с iDrive 7."
+        }
       }
     },
     {
@@ -6144,7 +7428,13 @@
       ],
       "requires": {},
       "optional": true,
-      "uninstallable": true
+      "uninstallable": true,
+      "texts": {
+        "ru": {
+          "title": "Woody Link service",
+          "description": "Служба Tailscale для автомобиля с ограниченными настройками: без выхода в интернет через узел, маршрутов, DNS и SSH. Используется приложением Woody Link."
+        }
+      }
     },
     {
       "id": "xdrive_studio",
@@ -6180,7 +7470,13 @@
           "apps/_sources/collection-alexp50-bmw-apps-4fb5a5dba1ec/LICENSE"
         ]
       },
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "texts": {
+        "ru": {
+          "title": "xDrive Studio",
+          "description": "Данные xDrive только для чтения: распределение крутящего момента, нагрузка на раздаточную коробку, проскальзывание колёс и динамика шасси."
+        }
+      }
     },
     {
       "id": "marku_x3_health",
@@ -6207,6 +7503,12 @@
         "shared": [
           "tools/fetch_release.py"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Здоровье X3",
+          "description": "Панель CBS, напряжения 12 В и блоков ECU только для чтения: приборы, история снимков и отчёт."
+        }
       }
     },
     {
@@ -6219,7 +7521,13 @@
       "mguHmi": [
         "ID7"
       ],
-      "version": "0.1.1"
+      "version": "0.1.1",
+      "texts": {
+        "ru": {
+          "title": "Нарды",
+          "description": "Короткие и длинные нарды: игра вдвоём или против компьютера."
+        }
+      }
     },
     {
       "id": "marku_x3_trips",
@@ -6246,6 +7554,12 @@
         "shared": [
           "tools/fetch_release.py"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Поездки и расходы",
+          "description": "Локальная история поездок, категории, топливо, итоги за период и экспорт CSV без геолокации."
+        }
       }
     },
     {
@@ -6258,7 +7572,13 @@
       "mguHmi": [
         "ID7"
       ],
-      "version": "0.1.1"
+      "version": "0.1.1",
+      "texts": {
+        "ru": {
+          "title": "Тетрис",
+          "description": "Тетрис для iDrive 7: семь фигур, уровни, рекорд и сохранение результата."
+        }
+      }
     },
     {
       "id": "marku_daily_hud",
@@ -6286,6 +7606,12 @@
         "shared": [
           "tools/fetch_release.py"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Только важное",
+          "description": "Слой отклонений напряжения 12 В, давления в шинах и CBS на приборной панели и HUD с предварительным просмотром в реальном времени."
+        }
       }
     },
     {
@@ -6313,6 +7639,12 @@
         "shared": [
           "tools/fetch_release.py"
         ]
+      },
+      "texts": {
+        "ru": {
+          "title": "Тёплый старт",
+          "description": "Приборы прогрева масла и охлаждающей жидкости, индикатор готовности и рекомендация по климату. Не записывает данные в блоки автомобиля."
+        }
       }
     }
   ]
