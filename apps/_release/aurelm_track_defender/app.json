@@ -1,0 +1,6 @@
+{
+  "id": "aurelm_track_defender",
+  "version": "1.0.0",
+  "title": "Track Defender",
+  "description": "Arcade shooter on the central display, drawn by the GPU renderer at 60 fps: drones attack the track in waves, the M car shoots them down. iDrive controller or touch. Parked only."
+}

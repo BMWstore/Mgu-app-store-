@@ -1,0 +1,121 @@
+{
+  "id": "aurelm-myairplay",
+  "kind": "tool",
+  "version": "1.0.1",
+  "title": "myAirPlay service",
+  "description": "For the app myAirPlay: the AirPlay receiver \"BMW iDrive\" (UxPlay's protocol on the head unit). The iPhone's screen mirroring decoded on the GPU into mgu-render's frame file and its sound into SmartXbar's CarLife input; a video sent with the AirPlay button (YouTube) played by its own player from the internet (mgu-uplink, through a proxy running as uid 13102). Opens the firewall for its ports only while the receiver runs.",
+  "files": [
+    {
+      "path": "probe.js",
+      "mode": "0644",
+      "sha256": "2385d629608fe0520f11bb76e538abcf122159a02e429966b1f4e766a87b279f"
+    },
+    {
+      "path": "dns.js",
+      "mode": "0644",
+      "sha256": "a529d23ebbbcd38349264754b844705b7587cdc5e4f6c92bf0df829f1235ff7b"
+    },
+    {
+      "path": "airplay.js",
+      "mode": "0644",
+      "sha256": "7afcf63dda4af8d4b8d176b98842a5b90e3215e8b353c61bcd33fb4a09b9bcba"
+    },
+    {
+      "path": "nft.js",
+      "mode": "0644",
+      "sha256": "aa02dc9c85926ee71a81d2c348dcf2d544d48c9a805cc178602e9dbb1827acaa"
+    },
+    {
+      "path": "receiver.js",
+      "mode": "0644",
+      "sha256": "876cb69b74573528805ad9f6d4714c09e5f27cc407ff7581f0c70ceccf2a20c2"
+    },
+    {
+      "path": "proxy.js",
+      "mode": "0644",
+      "sha256": "14eb7f5997df30679530c7693622eb43bdd2236cf290f429bf22389b3655aeeb"
+    },
+    {
+      "path": "cacert.pem",
+      "mode": "0644",
+      "sha256": "2ef52ad56b4803e264045c915e55c236cbfa045b84b81efefc218a19eb44bd2b"
+    },
+    {
+      "path": "sockgroup.js",
+      "mode": "0644",
+      "sha256": "f5acccfc204377c59824f0a71e0bf141d20ee806a4233bc377e8e4afb068ec85"
+    },
+    {
+      "path": "check.js",
+      "mode": "0644",
+      "sha256": "dd14c9d93335fe21a81557a6b9b6426601a386ce01398c6addf9fcc74e78dbf5"
+    },
+    {
+      "path": "cleanup.js",
+      "mode": "0644",
+      "sha256": "64ed5e998b83daead7a14b7ff30b89d8b94d9debbd21499bba068ee7bba2edac"
+    },
+    {
+      "path": "README.md",
+      "mode": "0644",
+      "sha256": "1086ee16fdaea91548a5aa0704d4dbe2d5e6d86a80cb2d732de0fbdc0b1a8c02"
+    },
+    {
+      "path": "uxplay-mgu",
+      "mode": "0755",
+      "sha256": "f782ff5a2ba9cc16cea64ea60c2b0532a51db34d09796b47e7c5257601ee6674"
+    },
+    {
+      "path": "UXPLAY-LICENSE",
+      "mode": "0644",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "FFMPEG-LICENSE",
+      "mode": "0644",
+      "sha256": "b634ab5640e258563c536e658cad87080553df6f34f62269a21d554844e58bfe"
+    }
+  ],
+  "units": [
+    {
+      "name": "aurelm-myairplay.socket"
+    },
+    {
+      "name": "aurelm-myairplay.service"
+    }
+  ],
+  "enable": [
+    {
+      "unit": "aurelm-myairplay.socket",
+      "target": "sockets.target"
+    }
+  ],
+  "recmgr": [
+    "aurelm-myairplay"
+  ],
+  "restart": [
+    "aurelm-myairplay.service"
+  ],
+  "internet": true,
+  "uids": [
+    13102
+  ],
+  "requires": {
+    "mgu-deploy": "0.7.0",
+    "mgu-uplink": "0.7.0"
+  },
+  "uninstallable": true,
+  "mguHmi": [
+    "ID7"
+  ],
+  "crashNames": [
+    "uxplay-mgu"
+  ],
+  "check": [
+    "check.js"
+  ],
+  "deactivate": [
+    "node",
+    "cleanup.js"
+  ]
+}

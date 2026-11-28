@@ -1,0 +1,36 @@
+{
+  "id": "xop-camrx",
+  "kind": "tool",
+  "version": "0.1.3",
+  "title": "Terrain Monitor: приёмник камер",
+  "description": "Приёмник камер для Terrain Monitor (GPL-3.0-or-later): принимает поток камер как ещё один получатель и отдаёт переднюю, левую и правую в рендерер. Запускается мостом xop-camera-bridge.",
+  "files": [
+    {
+      "path": "xop-camrx",
+      "mode": "0755",
+      "sha256": "d0ba7a0a4030aa57b19ceb13dc72b3d4a23407f6c46e6e4c88baafe048a47dfc"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "0644",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "LICENSE.intel-mfx-headers",
+      "mode": "0644",
+      "sha256": "625f7b0d334f2ecdfbdcce35f0032e6565af84ee4a079fd8b9b58215972000a6"
+    },
+    {
+      "path": "NOTICE",
+      "mode": "0644",
+      "sha256": "28caa3a44acc9fa327a8665dc80ff104174c35094351ed50ccb599c4bf389b7a"
+    }
+  ],
+  "units": [],
+  "enable": [],
+  "recmgr": [],
+  "restart": [],
+  "mguHmi": [
+    "ID7"
+  ]
+}

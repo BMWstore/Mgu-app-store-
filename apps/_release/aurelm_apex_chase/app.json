@@ -1,0 +1,6 @@
+{
+  "id": "aurelm_apex_chase",
+  "version": "1.0.0",
+  "title": "Apex Chase",
+  "description": "A maze chase in a city at night, drawn by the GPU renderer at 60 fps: the M car collects the fuel drops while four electric cars hunt it; a NITRO can drains their batteries. iDrive controller or swipes. Parked only."
+}

@@ -1,0 +1,7 @@
+{
+  "id": "aurelm_hybrid_cost",
+  "version": "1.1.2",
+  "title": "Hybrid Cost",
+  "description": "PHEV running cost calculator: live electric vs petrol cost per 100 km in 11 currencies, dynamic torque split, trip savings and a price editor for fuel and electricity",
+  "icon": "https://raw.githubusercontent.com/aurelmarius/bmw-apps/a95d5790f6f9a968ba9d9eb3d98a624a3a4ca755/aurelm_hybrid_cost.png"
+}

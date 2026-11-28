@@ -1,0 +1,7 @@
+{
+  "id": "aurelm_wheel_heat",
+  "version": "1.0.6",
+  "title": "Wheel Heating",
+  "description": "Steering wheel heating on/off from a favourite button: for a heated iDrive 8 (LCI) steering wheel without its own button, fitted to an iDrive 7 car",
+  "icon": "https://raw.githubusercontent.com/aurelmarius/bmw-apps/a95d5790f6f9a968ba9d9eb3d98a624a3a4ca755/aurelm_wheel_heat.png"
+}

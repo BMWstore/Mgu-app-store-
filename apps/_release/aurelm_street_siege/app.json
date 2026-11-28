@@ -1,0 +1,6 @@
+{
+  "id": "aurelm_street_siege",
+  "version": "1.1.0",
+  "title": "Street Siege",
+  "description": "Defend the M garage: cars storm the town by night and the M car stops them with its roof cannon. Five districts in turn (the yard, the docks, the warehouses, the parking, the scrapyard) laid out as mazes with wide streets: tyres, containers, warehouses, fences, pallets, wrecks, water, oil; power-ups; drawn by the GPU renderer at 60 fps. Parked only."
+}

@@ -1,0 +1,6 @@
+{
+  "id": "aurelm_snake",
+  "version": "1.0.0",
+  "title": "Snake",
+  "description": "Snake on the central display, drawn by the GPU renderer at 60 fps: steer with the iDrive controller (push or turn) or swipe on the screen. Parked only."
+}

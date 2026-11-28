@@ -1,0 +1,6 @@
+{
+  "id": "aurelm_solitaire",
+  "version": "1.0.0",
+  "title": "Solitaire",
+  "description": "Klondike solitaire drawn by the GPU renderer at 60 fps: a felt card table, cards that fly, flip and bounce home. Tap or press for the best move, drag cards, draw one or three, undo, hint, auto finish, statistics. Parked only."
+}

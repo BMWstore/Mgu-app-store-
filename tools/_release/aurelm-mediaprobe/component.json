@@ -1,0 +1,153 @@
+{
+  "id": "aurelm-mediaprobe",
+  "kind": "tool",
+  "version": "0.1.3",
+  "title": "Media Probe service",
+  "description": "For the app Media Probe: what the car offers a music player (the first step of a Music Assistant client). Watches the steering wheel's buttons, the source the HMI takes as playing, CarLife's bridge to BMW's media and the BMW MediaPlayer, and runs tests the app starts: source 287 with a tone, CarLife's metadata written, button forwarding, source 1046 with MP3 / M4A / AAC files, a growing file, a pipe and http:// streams on 127.0.0.1. Everything a test changes is undone when it ends. No internet. Logs to /var/opt/aurelm-mediaprobe/state/probe.log; Report copies it to a USB stick.",
+  "files": [
+    {
+      "path": "service.js",
+      "mode": "0644",
+      "sha256": "7f9e479403a2754efd6a4e5c1030bb2ba2567f965a79715f35585511edf1005b"
+    },
+    {
+      "path": "someip.js",
+      "mode": "0644",
+      "sha256": "0a9cc9d10e77937bffc2f640d6a1365518304a765491aa6f9970c54602759dee"
+    },
+    {
+      "path": "prepare.js",
+      "mode": "0644",
+      "sha256": "a89d941a842513a8eaed5fc245eaa3bcebaea7df94a5c436379eac779b59ed21"
+    },
+    {
+      "path": "scan.js",
+      "mode": "0644",
+      "sha256": "5ab372e596b49841f8ba04a398002e62a13820ff071bb296b8f3bd5aadcc3e1c"
+    },
+    {
+      "path": "id3.js",
+      "mode": "0644",
+      "sha256": "8f858038f73363875ac491b22ae5cc82868ceb1bfc4af65383bea79698f21270"
+    },
+    {
+      "path": "oapgen.js",
+      "mode": "0644",
+      "sha256": "03353755765fd356df9b22b5042e5cb2227e057bcc933713b2c16147684bae1a"
+    },
+    {
+      "path": "probe.js",
+      "mode": "0644",
+      "sha256": "82fb5cccdbb849e7851387087a0bb732c6264498423e67dba350c3f421091e26"
+    },
+    {
+      "path": "routes.js",
+      "mode": "0644",
+      "sha256": "899785cf8006e852040104033d4f935b66dcd3db4b8dba98fc1e0ecb4f156a82"
+    },
+    {
+      "path": "feeds.js",
+      "mode": "0644",
+      "sha256": "818449f14382c63501ddfaa482b6a79e811d1c9d126499439c25dc969cb79410"
+    },
+    {
+      "path": "tone.js",
+      "mode": "0644",
+      "sha256": "566f02a05aa60f2620f081afeb95c304732df006e7f97f1548202a49ff357963"
+    },
+    {
+      "path": "sockgroup.js",
+      "mode": "0644",
+      "sha256": "f422f4d397b29c087088448f75802c948681928d569b003bcf76d6d80f591840"
+    },
+    {
+      "path": "check.js",
+      "mode": "0644",
+      "sha256": "6602db787d1192a5318b6650cf7cc1e767277d87746ecc2caff102f45ddf2e39"
+    },
+    {
+      "path": "cleanup.js",
+      "mode": "0644",
+      "sha256": "7a8426170275e6d3796921b26cae18f7a14f5095084fe7a267c4900798b0033f"
+    },
+    {
+      "path": "README.md",
+      "mode": "0644",
+      "sha256": "e8433b273a0c61c5538c92f26d6c37991edb36d2f0f13fc8debf5f61f1f94ff5"
+    },
+    {
+      "path": "media/probe.mp3",
+      "mode": "0644",
+      "sha256": "f737bf3f98952a5c6dd9ccfb583d43b5de8f6ab0ac109d1bcd62ec9422ab6362"
+    },
+    {
+      "path": "media/probe.m4a",
+      "mode": "0644",
+      "sha256": "eaeacfb5db2dddf666d0e79edbafc677350b200426200e57748918f44b991184"
+    },
+    {
+      "path": "media/probe.aac",
+      "mode": "0644",
+      "sha256": "53d4ba3e41790f8777157c44ec25afb6bdbf7824fe16acf91474495aec394fcc"
+    },
+    {
+      "path": "media/live.mp3",
+      "mode": "0644",
+      "sha256": "0d8d161015af4e9fcb1e5a2606b826c284bbeefb96d4bea7bdb58e5389575aa1"
+    },
+    {
+      "path": "media/tone48.wav",
+      "mode": "0644",
+      "sha256": "8dce52f4fba1ce6273be9af793ede983d9f5dcc4f8baa09ead0c734e99134a6a"
+    },
+    {
+      "path": "media/cover.png",
+      "mode": "0644",
+      "sha256": "cb687d2f994b4badd6e71af31bd76d106584d6e8f6c612d3f13c4f847460d70a"
+    },
+    {
+      "path": "media/long.mp3",
+      "mode": "0644",
+      "sha256": "7ddddeac4871f0bfd7686b3d338e3462c1a704c555b3c7f8acb3e32cb46ccc45"
+    },
+    {
+      "path": "media/index.json",
+      "mode": "0644",
+      "sha256": "fed61096e033a1d006b4251b9776f6e15a996992b48ad24668c81e64320cd16e"
+    }
+  ],
+  "units": [
+    {
+      "name": "aurelm-mediaprobe.socket"
+    },
+    {
+      "name": "aurelm-mediaprobe.service"
+    }
+  ],
+  "enable": [
+    {
+      "unit": "aurelm-mediaprobe.socket",
+      "target": "sockets.target"
+    }
+  ],
+  "recmgr": [
+    "aurelm-mediaprobe"
+  ],
+  "restart": [
+    "aurelm-mediaprobe.service"
+  ],
+  "requires": {
+    "mgu-deploy": "0.7.0"
+  },
+  "uninstallable": true,
+  "mguHmi": [
+    "ID7"
+  ],
+  "check": [
+    "check.js"
+  ],
+  "deactivate": [
+    "node",
+    "cleanup.js"
+  ]
+}

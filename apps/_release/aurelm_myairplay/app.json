@@ -1,0 +1,7 @@
+{
+  "id": "aurelm_myairplay",
+  "version": "1.0.1",
+  "title": "myAirPlay",
+  "description": "The head unit as an AirPlay receiver for an iPhone: screen mirroring on the centre screen with the sound on the car's speakers (also with wireless CarPlay connected), and videos sent with the AirPlay button (YouTube) played by the head unit itself, with their controls on the iDrive. The picture shows while parked. Needs the myAirPlay service.",
+  "icon": "https://raw.githubusercontent.com/aurelmarius/bmw-apps/a95d5790f6f9a968ba9d9eb3d98a624a3a4ca755/aurelm_myairplay.png"
+}

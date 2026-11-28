@@ -1,0 +1,14 @@
+Apps kept after title/HMI curation: 178
+Tools included: 46
+Apps excluded because required upstream binaries are too large to include in this single Git source: base_player, jap_moonride, jap_ridetube, jap_ridewatch, marku_x3_home, mdq_ridetube, mgu_browser, oussem_youtube, vizualyse_chromium, vizualyse_steam
+App candidates removed as title collisions: 8
+
+Removed candidates (title | HMI | id/version/source -> winner id/version/source):
+ambient studio | ID7 | ambient_studio_full@0.1.5 (aq) -> woodr_ambient@0.1.7 (aq)
+hud | ID7 | amn_hudlyrics@0.7.2 (aq) -> woodr_hud@0.9.5 (aq)
+drive log | ID7 | woodr_drivelog@0.1.1 (aq) -> aref_drivelog@0.3.2 (aq)
+cluster themes | ID7 | cluster_themes@0.19.0 (aq) -> perea_cluster_themes@0.19.1 (aq)
+cluster themes | ID7 | vizualyse_cluster@0.3.1 (aq) -> perea_cluster_themes@0.19.1 (aq)
+dpf monitor | ID7 | idrive7_dpf_app@0.1.6 (aq) -> dpf_monitor@0.2.8 (aq)
+waze hud | ID7 | waze_hud@0.3.0 (aq) -> jap_waze_cluster@1.0.2 (aq)
+home assistant | ID7 | mdev_homeassistant@0.1.0 (aq) -> woodr_hass@0.8.2 (aq)
