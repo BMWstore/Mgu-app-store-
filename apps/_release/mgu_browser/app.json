@@ -1,0 +1,6 @@
+{
+  "id": "mgu_browser",
+  "version": "0.16.1",
+  "title": "Browser (experimental)",
+  "description": "Experimental iDrive browser with BMW audio integration and support for an owner-provided CDM; hardware/provider qualification remains required."
+}

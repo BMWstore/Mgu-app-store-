@@ -1,6 +1,6 @@
-Apps kept after title/HMI curation: 178
-Tools included: 46
-Apps excluded because required upstream binaries are too large to include in this single Git source: base_player, jap_moonride, jap_ridetube, jap_ridewatch, marku_x3_home, mdq_ridetube, mgu_browser, oussem_youtube, vizualyse_chromium, vizualyse_steam
+Apps kept after title/HMI curation: 180
+Tools included: 49
+Apps excluded because required upstream binaries are too large to include in this single Git source: base_player, jap_moonride, jap_ridetube, jap_ridewatch, marku_x3_home, mdq_ridetube, oussem_youtube, vizualyse_chromium, vizualyse_steam
 App candidates removed as title collisions: 8
 
 Removed candidates (title | HMI | id/version/source -> winner id/version/source):
