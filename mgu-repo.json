@@ -2029,18 +2029,14 @@
         "mgu-deploy": "0.7.5",
         "iteriodev-drplay": "1.2.0"
       },
-      "build": {
-        "python": "tools/fetch_release.py",
-        "args": [
-          "{dir}"
-        ],
-        "output": "dist/{id}@{version}.tgz",
-        "network": true,
-        "shared": [
-          "tools/fetch_release.py"
-        ]
-      },
+      "build": "unit",
       "uninstallable": true,
+      "artifact": {
+        "name": "oap-driverecorder-next@2.5.1.tgz",
+        "size": 767988,
+        "sha256": "7707bd677bff3073ca6e71edcaf3ade94ac0f5be00476d75ec1f084331b754e0",
+        "url": "apps/_release/oap-driverecorder-next/oap-driverecorder-next@2.5.1.tgz"
+      },
       "mguNeeds": [
         "renderer"
       ],
@@ -3624,7 +3620,7 @@
       "id": "kombikraft",
       "kind": "app",
       "version": "0.1.0",
-      "title": "KombiKraft Lab — Offline prototype",
+      "title": "KombiKraft Lab - Offline Prototype",
       "description": "Experimental native preferences app. No vehicle-validated release; factory menu injection, HUD rendering and KOMBI skin activation remain unavailable.",
       "path": "apps/_prebuilt/kombikraft",
       "manifest": "app.json",
@@ -3645,7 +3641,7 @@
       },
       "texts": {
         "ru": {
-          "title": "KombiKraft Lab — Offline prototype",
+          "title": "KombiKraft Lab - Offline Prototype",
           "description": "Экспериментальное приложение с собственными настройками. Нет версии, подтвержденной транспортным средством; Внедрение заводского меню, рендеринг HUD и активация скина KOMBI остаются недоступными."
         }
       }
@@ -5122,7 +5118,7 @@
     {
       "id": "pllana-airplay-receiver",
       "kind": "tool",
-      "title": "PllanaCast for BMW Empfänger",
+      "title": "PllanaCast for BMW Receiver",
       "description": "UxPlay receiver, video and BMW audio output for PllanaCast for BMW",
       "author": "Leon Pllana IT-Solutions",
       "version": "0.6.3",
@@ -5141,7 +5137,7 @@
       ],
       "texts": {
         "ru": {
-          "title": "PllanaCast for BMW Empfänger",
+          "title": "PllanaCast for BMW Receiver",
           "description": "Приёмник UxPlay для PllanaCast for BMW: видео и вывод звука через аудиосистему автомобиля."
         }
       }
@@ -6181,7 +6177,7 @@
     {
       "id": "xop-camera-bridge",
       "kind": "tool",
-      "title": "Terrain Monitor: камеры",
+      "title": "Terrain Monitor: Camera Bridge",
       "description": "Мост камер Terrain Monitor: по запросу страницы «Камеры» запускает приёмник xop-camrx (передняя, левая, правая) и останавливает его. Только чтение видеопотока.",
       "version": "0.1.3",
       "artifact": {
@@ -6200,7 +6196,7 @@
       ],
       "texts": {
         "ru": {
-          "title": "Terrain Monitor: камеры",
+          "title": "Terrain Monitor: Camera Bridge",
           "description": "Запускает и останавливает приёмник камер Terrain Monitor по запросу страницы «Камеры». Только чтение видеопотока."
         }
       }
@@ -6208,7 +6204,7 @@
     {
       "id": "xop-camrx",
       "kind": "tool",
-      "title": "Terrain Monitor: приёмник камер",
+      "title": "Terrain Monitor: Camera Receiver",
       "description": "Приёмник камер для Terrain Monitor (GPL-3.0-or-later): принимает поток камер как ещё один получатель и отдаёт переднюю, левую и правую в рендерер. Запускается мостом xop-camera-bridge.",
       "version": "0.1.3",
       "artifact": {
@@ -6226,7 +6222,7 @@
       ],
       "texts": {
         "ru": {
-          "title": "Terrain Monitor: приёмник камер",
+          "title": "Terrain Monitor: Camera Receiver",
           "description": "Приёмник видеопотоков передней и боковых камер для Terrain Monitor; передаёт изображение в renderer."
         }
       }
@@ -7356,7 +7352,7 @@
       "id": "marku_kaluga_cameras",
       "kind": "app",
       "version": "0.9.3",
-      "title": "Waze Стрелка",
+      "title": "Waze Strelka",
       "description": "Waze on Cluster с настройками карты, HUD, CarPlay, Android Auto и дополнительным разделом камер",
       "path": "apps/_prebuilt/marku_kaluga_cameras",
       "manifest": "app.json",
@@ -7379,7 +7375,7 @@
       },
       "texts": {
         "ru": {
-          "title": "Waze Стрелка",
+          "title": "Waze Strelka",
           "description": "Waze on Cluster с настройками карты, HUD, CarPlay и Android Auto, а также дополнительным разделом камер."
         }
       }
@@ -7482,7 +7478,7 @@
       "id": "marku_x3_health",
       "kind": "app",
       "version": "0.2.0",
-      "title": "Здоровье X3",
+      "title": "X3 Health",
       "description": "Read-only приборная панель CBS, 12 В и блоков ECU: приборы, история снимков, отчёт",
       "requires": {
         "mgu-deploy": "0.7.11"
@@ -7506,7 +7502,7 @@
       },
       "texts": {
         "ru": {
-          "title": "Здоровье X3",
+          "title": "X3 Health",
           "description": "Панель CBS, напряжения 12 В и блоков ECU только для чтения: приборы, история снимков и отчёт."
         }
       }
@@ -7516,7 +7512,7 @@
       "kind": "app",
       "path": "apps/_sources/mistergahan-mgu-backgammon/apps/dk_backgammon",
       "build": "unit",
-      "title": "Нарды",
+      "title": "Backgammon",
       "description": "Короткие и длинные нарды: вдвоём или с компьютером.",
       "mguHmi": [
         "ID7"
@@ -7524,7 +7520,7 @@
       "version": "0.1.1",
       "texts": {
         "ru": {
-          "title": "Нарды",
+          "title": "Backgammon",
           "description": "Короткие и длинные нарды: игра вдвоём или против компьютера."
         }
       }
@@ -7533,7 +7529,7 @@
       "id": "marku_x3_trips",
       "kind": "app",
       "version": "0.2.0",
-      "title": "Поездки и расходы",
+      "title": "Trips and Expenses",
       "description": "Локальные поездки, категории, топливо, итоги за период и CSV без геолокации",
       "requires": {
         "mgu-deploy": "0.7.11"
@@ -7557,7 +7553,7 @@
       },
       "texts": {
         "ru": {
-          "title": "Поездки и расходы",
+          "title": "Trips and Expenses",
           "description": "Локальная история поездок, категории, топливо, итоги за период и экспорт CSV без геолокации."
         }
       }
@@ -7567,7 +7563,7 @@
       "kind": "app",
       "path": "apps/_sources/mistergahan-mgu-backgammon/apps/dk_tetris",
       "build": "unit",
-      "title": "Тетрис",
+      "title": "Tetris",
       "description": "Тетрис для iDrive 7: семь фигур, уровни, рекорд и сохранение.",
       "mguHmi": [
         "ID7"
@@ -7575,7 +7571,7 @@
       "version": "0.1.1",
       "texts": {
         "ru": {
-          "title": "Тетрис",
+          "title": "Tetris",
           "description": "Тетрис для iDrive 7: семь фигур, уровни, рекорд и сохранение результата."
         }
       }
@@ -7584,7 +7580,7 @@
       "id": "marku_daily_hud",
       "kind": "app",
       "version": "0.2.0",
-      "title": "Только важное",
+      "title": "Essential Alerts",
       "description": "Слой отклонений 12 В, шин и CBS на приборной панели/HUD с живым превью",
       "requires": {
         "cluster-render": "0.4.0",
@@ -7609,7 +7605,7 @@
       },
       "texts": {
         "ru": {
-          "title": "Только важное",
+          "title": "Essential Alerts",
           "description": "Слой отклонений напряжения 12 В, давления в шинах и CBS на приборной панели и HUD с предварительным просмотром в реальном времени."
         }
       }
@@ -7618,7 +7614,7 @@
       "id": "marku_x3_warm",
       "kind": "app",
       "version": "0.2.0",
-      "title": "Тёплый старт",
+      "title": "Warm Start",
       "description": "Приборы прогрева масла/ОЖ, кольцо готовности и рекомендация климата без записи в блоки",
       "requires": {
         "mgu-deploy": "0.7.11"
@@ -7642,7 +7638,7 @@
       },
       "texts": {
         "ru": {
-          "title": "Тёплый старт",
+          "title": "Warm Start",
           "description": "Приборы прогрева масла и охлаждающей жидкости, индикатор готовности и рекомендация по климату. Не записывает данные в блоки автомобиля."
         }
       }
