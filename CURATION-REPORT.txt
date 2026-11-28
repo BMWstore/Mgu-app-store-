@@ -1,6 +1,7 @@
-Apps kept after title/HMI curation: 180
-Tools included: 49
-Apps excluded because required upstream binaries are too large to include in this single Git source: base_player, jap_moonride, jap_ridetube, jap_ridewatch, marku_x3_home, mdq_ridetube, oussem_youtube, vizualyse_chromium, vizualyse_steam
+Apps kept after title/HMI curation: 177
+Tools included: 45
+Apps served by official Releases sources: mgu_browser (pllanaio/mgu-browser), jap_ridetube (JustAnotherPU/ridetube)
+Apps excluded because required upstream binaries are too large to include in this single Git source: base_player, drake1804_checks, drake1804_youtube, jap_moonride, jap_ridetube, jap_ridewatch, marku_x3_home, mdq_ridetube, mgu_browser, oussem_youtube, vizualyse_chromium, vizualyse_steam
 App candidates removed as title collisions: 8
 
 Removed candidates (title | HMI | id/version/source -> winner id/version/source):

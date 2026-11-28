@@ -1,6 +1,6 @@
-# MGU App Studio unified source
+# MGU App Studio curated source
 
-This repository is the single MGU Store source for the curated app set. It keeps one app per title and head-unit variant.
+This repository is the main curated MGU Store source. It keeps one app per title and head-unit variant. Browser and RideTube use their official Releases sources, which the Studio adds automatically; they are intentionally not duplicated here.
 
 The vehicle reads `mgu-repo.json` from `main`. Apps with release packages download them through the car's configured internet proxy and verify the upstream size and SHA-256 before installation. Source-built apps use the included upstream build files.
 
