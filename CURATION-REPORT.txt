@@ -1,8 +1,10 @@
-Apps kept after title/HMI curation: 177
-Tools included: 45
+Apps kept after title/HMI curation: 180
+Tools included: 47
 Apps served by official Releases sources: mgu_browser (pllanaio/mgu-browser), jap_ridetube (JustAnotherPU/ridetube)
 Apps excluded because required upstream binaries are too large to include in this single Git source: base_player, drake1804_checks, drake1804_youtube, jap_moonride, jap_ridetube, jap_ridewatch, marku_x3_home, mdq_ridetube, mgu_browser, oussem_youtube, vizualyse_chromium, vizualyse_steam
 App candidates removed as title collisions: 8
+
+Reviewed additions from asloocod/bmw-mgu-apps-public-main.zip: vr_hud_turn, vr_strobe, vr_xdrive; tools vr-hud-turn and vr-warmup. No visible title collision with the curated app catalog. vr_xdrive overlaps the xDrive-off control in Advokat Engine Config and is documented for compatible X5 G05/X6 G06 vehicles with VIP 0F2520. vr_strobe operates lighting outputs and is documented for closed-area use only; its supported hardware is model-dependent.
 
 Removed candidates (title | HMI | id/version/source -> winner id/version/source):
 ambient studio | ID7 | ambient_studio_full@0.1.5 (aq) -> woodr_ambient@0.1.7 (aq)
