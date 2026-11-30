@@ -7742,8 +7742,8 @@
       "id": "vr-hud-turn",
       "kind": "tool",
       "version": "0.2.3",
-      "title": "Поворотники на HUD (сервис)",
-      "description": "Стрелки поворотников на проекционном дисплее: мигают в такт, при аварийке обе. В Sport у стрелок своя высота, чтобы не задевать тахометр. Положение, цвет и яркость меняются в приложении «Поворотники на HUD». Рисует через Cluster renderer, машину только читает.",
+      "title": "HUD Turn Signals service",
+      "description": "Сервис мигающих стрелок поворотников на HUD. Рисует через Cluster renderer и только читает данные автомобиля.",
       "mguHmi": [
         "ID7"
       ],
@@ -7847,14 +7847,20 @@
       "restart": [
         "vr-hud-turn.service"
       ],
-      "path": "apps/_sources/bmw-mgu-apps-public-main/tools/vr-hud-turn"
+      "path": "apps/_sources/bmw-mgu-apps-public-main/tools/vr-hud-turn",
+      "texts": {
+        "ru": {
+          "title": "HUD Turn Signals service",
+          "description": "Сервис мигающих стрелок поворотников на HUD. Рисует через Cluster renderer и только читает данные автомобиля."
+        }
+      }
     },
     {
       "id": "vr-warmup",
       "kind": "tool",
       "version": "0.1.0",
-      "title": "Прогрев двигателя",
-      "description": "Синий термометр на приборке, пока мотор заведён и масло холоднее 80 °C. Рисует через Cluster renderer (нужна своя сцена у panel, см. README), машину только читает.",
+      "title": "Engine Warm-up indicator",
+      "description": "Индикатор прогрева масла на приборной панели. Требуется настройка сцены Cluster renderer по README компонента; приложение только читает данные автомобиля.",
       "mguHmi": [
         "ID7"
       ],
@@ -7933,7 +7939,13 @@
       "restart": [
         "vr-warmup.service"
       ],
-      "path": "apps/_sources/bmw-mgu-apps-public-main/tools/vr-warmup"
+      "path": "apps/_sources/bmw-mgu-apps-public-main/tools/vr-warmup",
+      "texts": {
+        "ru": {
+          "title": "Engine Warm-up indicator",
+          "description": "Индикатор прогрева масла на приборной панели. Требуется настройка сцены Cluster renderer по README компонента; приложение только читает данные автомобиля."
+        }
+      }
     }
   ]
 }
