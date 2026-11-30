@@ -1,0 +1,10 @@
+# These publisher packages are installed from their official Store sources.
+# Keep the historical snapshots in Git, but omit them from the branch tarball
+# the head unit downloads for this curated source.
+upstream/iterio-car-apps/** export-ignore
+apps/_sources/bimmer-lab-apps/** export-ignore
+apps/_release/oap-driverecorder-next/** export-ignore
+apps/_release/iteriodev_seats/** export-ignore
+apps/_release/iteriodev_turnview/** export-ignore
+apps/_release/aurelm_lap_record/** export-ignore
+apps/_release/aurelm_lucky_sevens/** export-ignore

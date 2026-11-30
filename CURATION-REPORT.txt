@@ -1,6 +1,7 @@
-Apps kept after title/HMI curation: 180
-Tools included: 47
+Apps kept after title/HMI curation: 174
+Tools included: 45
 Apps served by official Releases sources: mgu_browser (pllanaio/mgu-browser), jap_ridetube (JustAnotherPU/ridetube)
+Apps delegated to their publisher sources to avoid stale duplicate packages: iteriodev_seats, iteriodev_turnview, oap-driverecorder-next (IterioDev/car-apps); idrive_hud_widgets (bimmer-lab/apps); aurelm_lap_record and aurelm_lucky_sevens (aurelmarius/bmw-games, Releases).
 Apps excluded because required upstream binaries are too large to include in this single Git source: base_player, drake1804_checks, drake1804_youtube, jap_moonride, jap_ridetube, jap_ridewatch, marku_x3_home, mdq_ridetube, mgu_browser, oussem_youtube, vizualyse_chromium, vizualyse_steam
 App candidates removed as title collisions: 8
 
